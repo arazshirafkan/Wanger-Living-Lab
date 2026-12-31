@@ -150,7 +150,8 @@ def run_self_tests():
 
     pv_rows = [{"timestamp":"pv","load_kwh":"0.5","pv_kwh":"1.0",
                 "grid_available":"0","critical_load_kwh":"0.3"}]
-    pv_summary, _ = simulate(pv_rows, cfg)
+    pv_cfg = Config(battery_kwh=4, initial_soc=0.5, minimum_soc=0.25, max_charge_kw=10, max_discharge_kw=10, interval_hours=1)
+    pv_summary, _ = simulate(pv_rows, pv_cfg)
     assert abs(pv_summary["battery_charge_kwh"] - 0.5) < 1e-9, pv_summary
 
     with tempfile.TemporaryDirectory() as tmp:
