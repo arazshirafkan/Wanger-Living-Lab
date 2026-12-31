@@ -57,7 +57,7 @@ def maximum_matching(demands,resources):
                 resource_to_demand[rid]=di
                 return True
         return False
-    order=sorted(range(len(demands)),key=lambda i:(len(demands[i]["candidates"]),demands[i]["priority"],demands[i]["slot_id"]))
+    order=sorted(range(len(demands)),key=lambda i:(len(demands[i]["candidates"]),0 if demands[i]["guardian_required"] else 1,demands[i]["priority"],demands[i]["slot_id"]))
     for di in order: visit(di,set())
     return {di:rid for rid,di in resource_to_demand.items()}
 def validate(tasks,availability):
@@ -77,7 +77,7 @@ def validate(tasks,availability):
             task_required[t["slot_id"]]+=duration*t["required_people"]
             for n in range(t["required_people"]):
                 candidates=sorted(rid for rid,roles in available.items() if roles & t["roles"])
-                demands.append({"slot_id":t["slot_id"],"unit":n+1,"candidates":candidates,"priority":{"critical":0,"high":1,"normal":2}[t["criticality"]]})
+                demands.append({"slot_id":t["slot_id"],"unit":n+1,"candidates":candidates,"guardian_required":t["guardian_required"]=="1","priority":{"critical":0,"high":1,"normal":2}[t["criticality"]]})
         matched=maximum_matching(demands,available)
         duration=(end-start).total_seconds()/3600
         covered_by_slot=defaultdict(int)
