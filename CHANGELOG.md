@@ -1,4 +1,23 @@
-# Changelog\n\n## 2026-12-31 — Dependency analysis, energy simulator and caregiver handbook\n- Executed simulator syntax compilation, self-tests (outage discharge, grid import, PV charging during outage, negative-energy, invalid critical-load and grid-flag inputs) and synthetic winter/summer CLI run; all final checks passed. Synthetic example showed zero unmet critical energy in both groups but is not site evidence.\n- Added a common-cause dependency map and 14 shared-dependency failure themes linked to the existing hazard register and FMEA.\n- Added a plain-language family/caregiver operations handbook template with handover acceptance, failure cards, outage guidance and private-data boundaries.\n- Added a dependency-free Python energy screening simulator, CSV input contract, synthetic winter/summer demonstration data and run instructions.\n- Added simulator self-tests and explicit limitations; no equipment sizing, electrical design or safety verification is claimed.\n- Updated README, roadmap and RTM to link new artifacts and map existing requirements to evidence.\n- All content remains proposed; no site data, hardware purchase, deployment or installation is authorized.\n\n# Changelog
+## 2026-12-31 — Water, climate and integrated digital architecture
+- Added a water balance simulator with first-flush, tank storage/overflow, non-potable demand and strict potable/aquaponics stream separation.
+- Added a house/greenhouse climate screening simulator with separate zone runs, thermal balance, humidity, dehumidification and condensation-risk indicators.
+- Added a technology-neutral local-first digital architecture, trust zones, data classification, recovery design and initial threat model.
+- Updated SRS-001 to v0.3.0 and added seven requirements; updated RTM, open decisions, VVP, README and Stage 2 roadmap.
+- Synthetic examples and model self-tests are engineering aids only; physical performance, water quality, regulatory compliance and equipment sizing remain unverified.
+- No technology selected, no hardware purchased, no paid services or deployment authorized.
+
+# Changelog
+
+## 2026-12-31 — Dependency analysis, energy simulator and caregiver handbook
+- Executed simulator syntax compilation, self-tests (outage discharge, grid import, PV charging during outage, negative-energy, invalid critical-load and grid-flag inputs) and synthetic winter/summer CLI run; all final checks passed. Synthetic example showed zero unmet critical energy in both groups but is not site evidence.
+- Added a common-cause dependency map and 14 shared-dependency failure themes linked to the existing hazard register and FMEA.
+- Added a plain-language family/caregiver operations handbook template with handover acceptance, failure cards, outage guidance and private-data boundaries.
+- Added a dependency-free Python energy screening simulator, CSV input contract, synthetic winter/summer demonstration data and run instructions.
+- Added simulator self-tests and explicit limitations; no equipment sizing, electrical design or safety verification is claimed.
+- Updated README, roadmap and RTM to link new artifacts and map existing requirements to evidence.
+- All content remains proposed; no site data, hardware purchase, deployment or installation is authorized.
+
+# Changelog
 
 ## 2026-12-31 — FMEA, continuity and energy architecture
 - Added FMEA-001 with 24 preliminary failure modes, S/O/D scoring, RPN caveats and risk-acceptance rules.

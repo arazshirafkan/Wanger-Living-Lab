@@ -1,5 +1,5 @@
 # Requirements Traceability Matrix (RTM)
-Status: DRAFT · Baseline: SRS-001 v0.2.0
+Status: DRAFT · Baseline: SRS-001 v0.3.0
 
 This matrix links each requirement to a design domain, hazard themes and intended verification evidence. Hazard IDs refer to `engineering/failure-analysis/initial-hazard-register.md`. A blank or TBD mapping is a gap to resolve, not proof of no risk.
 
@@ -28,6 +28,8 @@ This matrix links each requirement to a design domain, hazard themes and intende
 | WLL-HOM-004 | UX | H-006,H-010 | D | Usability report |
 | WLL-HOM-005 | Security | H-007 | T | Audit-log test |
 | WLL-HOM-006 | Procurement/Architecture | H-006,H-007 | R | Platform evaluation |
+| WLL-HOM-007 | Local Control Architecture | H-006,H-016 | A/T | Integrated digital architecture and controller isolation test |
+| WLL-HOM-008 | Observability/Data Quality | H-006,H-017 | T | Stale, missing and implausible telemetry tests |
 | WLL-ENE-001 | Energy | H-001,H-002,H-005 | A | Approved load inventory |
 | WLL-ENE-002 | Energy | H-001,H-002 | R | Load-tier schedule |
 | WLL-ENE-003 | Electrical | H-001 | P | Licensed design/inspection certificate |
@@ -39,9 +41,13 @@ This matrix links each requirement to a design domain, hazard themes and intende
 | WLL-WAT-003 | Water | H-003 | T | Leak/overflow test |
 | WLL-WAT-004 | Water | H-003,H-007 | D | Metering demonstration |
 | WLL-WAT-005 | Water | H-004 | P/R | Treatment validation and lab records |
+| WLL-WAT-006 | Water/Resource Modeling | H-003,H-004 | A | Water balance simulator, local rainfall series, catchment and measured demand evidence |
+| WLL-WAT-007 | Water/Architecture | H-004 | R/P | Water stream boundary review and plumbing professional approval |
 | WLL-CLM-001 | HVAC | H-005 | P/T | Professional design and commissioning |
 | WLL-CLM-002 | HVAC/Controls | H-005,H-006 | T | Sensor/actuator fault test |
 | WLL-CLM-003 | Building Design | H-005 | A | Passive-design analysis |
+| WLL-CLM-004 | Climate/Greenhouse | H-005,H-006 | A | Separate house/greenhouse climate model runs and seasonal inputs |
+| WLL-CLM-005 | Climate/Building Physics | H-005,H-006 | A/T | Humidity/condensation screening, measured sensor comparison and professional review |
 | WLL-GRN-001 | Greenhouse | H-005,H-006 | A/T | Climate failure test |
 | WLL-GRN-002 | Horticulture | TBD | R | Crop/season plan |
 | WLL-GRN-003 | Habitat/Greenhouse | H-005,H-008 | P/R | Species welfare review |
@@ -57,6 +63,7 @@ This matrix links each requirement to a design domain, hazard themes and intende
 | WLL-SEC-002 | Identity/Access | H-007 | T | Role and credential test |
 | WLL-SEC-003 | Remote Access | H-007 | I/R | Configuration and approval record |
 | WLL-SEC-004 | Backup/Data | H-006,H-007 | T | Restore drill |
+| WLL-SEC-005 | Network Security | H-007,H-016,H-023 | A/T | Trust-zone architecture, segmentation and revocation tests |
 | WLL-PRV-001 | Data Governance | H-007 | R | Data inventory |
 | WLL-PRV-002 | Privacy/Network | H-007 | T/R | Traffic inspection |
 | WLL-PRV-003 | UX/Privacy | H-007 | R/D | Resident privacy review |

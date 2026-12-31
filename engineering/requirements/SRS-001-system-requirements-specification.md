@@ -1,5 +1,5 @@
 # SRS-001 — System Requirements Specification
-Status: DRAFT · Version: 0.2.0 · Baseline date: 2026-12-31 · updated with FMEA/continuity/energy work
+Status: DRAFT · Version: 0.3.0 · Baseline date: 2026-12-31 · updated with water/climate/digital architecture models
 Owner approval: PENDING
 Applies to: Wanger Living Lab, future site-specific family property
 
@@ -81,6 +81,8 @@ Priority: MUST, SHOULD, COULD. Safety and legal obligations supersede convenienc
 - WLL-HOM-004 [SHOULD, C2]: The resident interface should present clear system state, alert severity, recommended safe action and last update time. Verify by usability test.
 - WLL-HOM-005 [MUST, C1]: The system shall record material configuration changes with actor, timestamp and change summary, subject to privacy and retention policy. Verify by audit-log test.
 - WLL-HOM-006 [MUST, C1]: Device and platform selection shall consider support lifecycle, update provenance, interoperability, offline behavior, repairability and replacement options. Verify by procurement evaluation record.
+- WLL-HOM-007 [MUST, C1]: Each C1 domain controller shall retain its defined local fallback when the integration bus, central server, internet or cloud identity is unavailable. Verify by isolated fault testing.
+- WLL-HOM-008 [MUST, C1]: Loss, staleness or implausibility of sensor telemetry shall be surfaced as UNKNOWN/STALE/FAULT and shall not be represented as a safe or normal condition. Verify by sensor and data-path fault tests.
 
 ### 8.4 Energy
 - WLL-ENE-001 [MUST, C1]: All known household loads shall be inventoried and assigned a criticality tier before energy storage or generation is sized. Verify by reviewed load schedule.
@@ -101,11 +103,15 @@ Priority: MUST, SHOULD, COULD. Safety and legal obligations supersede convenienc
 - WLL-WAT-003 [MUST, C1]: Leak and overflow scenarios shall have documented detection, isolation, drainage and human response measures. Verify by controlled test.
 - WLL-WAT-004 [SHOULD, C2]: Water monitoring should quantify major uses and identify abnormal flow patterns while respecting privacy. Verify by demonstration.
 - WLL-WAT-005 [MUST, C1]: Water reuse and treatment shall be designed for the intended end use and applicable local law; sensor readings alone shall not certify drinking-water safety. Verify by laboratory evidence and professional review where required.
+- WLL-WAT-006 [MUST, C1]: Rainwater feasibility shall be assessed with a traceable time-series water balance including catchment area, rainfall, runoff losses, first-flush diversion, storage capacity, demand and overflow. Verify by reproducible model review using local climate and measured demand data.
+- WLL-WAT-007 [MUST, C0]: Water-flow models and control interfaces shall explicitly preserve potable, non-potable, wastewater and aquaponics process-water boundaries; no model output or software command may imply potable safety or authorize cross-connection. Verify by interface review and professional plumbing assessment.
 
 ### 8.6 Climate and greenhouse
 - WLL-CLM-001 [MUST, C1]: Occupied spaces shall have professionally designed ventilation and temperature control appropriate to local climate and applicable requirements. Verify by professional design review and commissioning.
 - WLL-CLM-002 [MUST, C1]: Loss of a climate sensor or actuator shall be detectable where it could create a hazardous condition. Verify by fault test.
 - WLL-CLM-003 [SHOULD, C2]: Passive design, shading, insulation and natural ventilation should be evaluated before adding complex active control. Verify by energy/building analysis.
+- WLL-CLM-004 [MUST, C1]: House and greenhouse climate feasibility shall be modeled as separate zones with documented thermal, ventilation, solar and moisture assumptions and seasonal boundary conditions. Verify by reproducible analysis and independent review.
+- WLL-CLM-005 [MUST, C1]: Climate analysis shall identify potential overheating, under-temperature, excessive humidity and condensation conditions, while explicitly stating model limitations and required physical measurements. Verify by model review and sensor-data comparison before design use.
 - WLL-GRN-001 [MUST, C1]: Greenhouse control shall define safe responses to overheating, freezing, ventilation failure, irrigation failure and power loss. Verify by hazard review and test.
 - WLL-GRN-002 [MUST, C2]: Plant selection and production targets shall be based on local climate, available light, water, labor and growing season. Verify by horticultural plan review.
 - WLL-GRN-003 [MUST, C1]: Animal spaces shall not be placed in a greenhouse solely for convenience; species-specific welfare, air quality, thermal, hygiene and biosecurity requirements must be assessed. Verify by expert review.
@@ -125,6 +131,7 @@ Priority: MUST, SHOULD, COULD. Safety and legal obligations supersede convenienc
 - WLL-SEC-002 [MUST, C1]: Users shall have individual identities and least-privilege permissions; shared permanent administrator credentials are prohibited. Verify by access-control test.
 - WLL-SEC-003 [MUST, C1]: Remote access shall remain disabled until a documented threat model, approved design and explicit owner authorization exist. Verify by configuration inspection.
 - WLL-SEC-004 [MUST, C1]: Backups containing household data shall be protected against unauthorized access and their restoration shall be tested. Verify by restore drill.
+- WLL-SEC-005 [MUST, C1]: Digital architecture shall define explicit trust zones, deny-by-default inter-zone and external data flows, and a tested method for revoking device and human access. Verify by network policy review and segmentation/revocation tests.
 - WLL-PRV-001 [MUST, C1]: Each data source shall have a documented purpose, data type, access role, retention period and deletion process. Verify by data inventory review.
 - WLL-PRV-002 [MUST, C1]: Audio, video, occupancy and children's personal data shall not be sent to external services by default. Any exception requires informed consent and explicit owner approval. Verify by traffic inspection and configuration review.
 - WLL-PRV-003 [MUST, C1]: Residents shall have understandable notice and appropriate control over sensing and data sharing in their living spaces. Verify by privacy review and usability test.

@@ -42,6 +42,9 @@ The project may eventually cover smart-home control, local computing and AI, ene
 - [Common-cause dependency analysis](engineering/architecture/common-cause-dependency-analysis.md).
 - [Family and caregiver operations handbook](operations/family-and-caregiver-handbook.md).
 - [Energy simulation tool and sample data](tools/README.md).
+- [Water balance model](tools/water-model-README.md) and [sample data](tools/data/water-sample.csv).
+- [House/greenhouse climate model](tools/climate-model-README.md) and [sample data](tools/data/climate-sample.csv).
+- [Integrated digital architecture](engineering/architecture/integrated-digital-architecture.md).
 - [Hazard register](engineering/failure-analysis/initial-hazard-register.md) and [FMEA-001](engineering/failure-analysis/FMEA-001-initial-failure-mode-and-effects-analysis.md).
 - [Failure drill plan](engineering/failure-analysis/failure-drill-plan.md).
 - [Continuity architecture and absence scenarios](docs/02-continuity-system/continuity-architecture-and-scenarios.md).
@@ -80,7 +83,7 @@ Life-safety systems, electrical installations, potable-water systems, structural
 
 ## Current next step
 
-Review the SRS, FMEA, common-cause dependency analysis, continuity scenarios and caregiver handbook with the co-owner and qualified professionals. Run the energy simulator's self-test, then populate it only with sourced or measured seasonal load/PV data after a real site and equipment list exist. Do not select hardware or begin construction before the requirements and safety gates are satisfied.
+Review the SRS, FMEA, water/climate models, integrated digital architecture, common-cause dependency analysis, continuity scenarios and caregiver handbook with the co-owner and qualified professionals. Run all model self-tests, then replace synthetic inputs with sourced or measured local data. Do not select hardware or begin construction before the requirements and safety gates are satisfied.
 
 ---
 **Repository:** `arazshirafkan/Wanger-Living-Lab`  

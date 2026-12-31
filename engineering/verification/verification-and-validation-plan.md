@@ -67,3 +67,27 @@ Required software checks before model use:
 - Independently review energy balance and units before accepting any result.
 
 Model validation for a real site remains BLOCKED until measured or sourced time-series data, utility-meter reconciliation, battery/inverter manufacturer data, weather/yield inputs and independent engineering review are available. Synthetic sample success does not verify physical performance, electrical safety, autonomy or equipment sizing.
+
+
+## 11. Water balance model verification
+Tool: `tools/water_balance_simulator.py`; interface: `tools/water-model-README.md`.
+- Run `python tools/water_balance_simulator.py --self-test`.
+- Confirm first-flush diversion is applied once per rainfall event, tank capacity/overflow is respected and storage never becomes negative.
+- Confirm potable demand is reported but never served by the rain tank, and aquaponics makeup remains a separate stream.
+- Confirm invalid runoff coefficient and negative demand/rainfall inputs are rejected.
+- Validate with local daily rainfall, surveyed catchment area, measured end-use demand and actual tank geometry. This model does not certify water quality or plumbing safety.
+
+## 12. House and greenhouse climate model verification
+Tool: `tools/climate_simulator.py`; interface: `tools/climate-model-README.md`.
+- Run `python tools/climate_simulator.py --self-test`.
+- Run house and greenhouse datasets separately using zone-specific thermal mass, envelope UA, ventilation, solar gain, moisture generation and setpoints.
+- Check psychrometric round-trip, heating/cooling response, humidity bounds, dehumidification limits and condensation warning behavior.
+- Compare outputs with calibrated temperature/RH sensors and independent building-services calculations before design use.
+- Synthetic data does not validate overheating, crop suitability, ventilation compliance, mold risk, HVAC capacity or animal welfare.
+
+## 13. Digital architecture verification
+- Review trust boundaries and confirm no direct public route to C0/C1 controls.
+- Demonstrate local fallback with internet, general server and integration bus independently disconnected.
+- Verify stale telemetry is surfaced as unknown/fault, not normal.
+- Test least privilege, caregiver expiry, admin elevation, device revocation, offline backup restoration and external-egress denial.
+- Complete professional review for interfaces to certified life-safety, electrical, water and HVAC systems.

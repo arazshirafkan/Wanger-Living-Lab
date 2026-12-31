@@ -25,6 +25,8 @@ This register prevents unknown facts from silently becoming design assumptions.
 | ODC-018 | Constraint | No physical installation or animal stocking during documentation phase | Prevent premature deployment | Applies until separate approval | ACTIVE |
 | ODC-019 | Assumption | Local-first is preferred for core control | Reduces cloud dependency | Validate against use cases | PROVISIONAL |
 | ODC-020 | Assumption | Human care remains available for children and animals | Essential ethical/safety boundary | Must be formalized privately | REQUIRED, NOT VERIFIED |
+| ODC-021 | Input | Local daily rainfall, catchment geometry, runoff behavior and end-use demand profiles | Rainwater yield/storage feasibility | Populate water model only after region/site and meter data exist | OPEN |
+| ODC-022 | Input | Separate measured house/greenhouse temperature, humidity, ventilation, solar transmission and moisture-generation profiles | Zone-specific climate feasibility | Calibrate separate model inputs after climate/site shortlist | OPEN |
 
 ## Decision record template
 Decision ID; question; options; evaluation criteria; evidence; cost and maintenance implications; safety/privacy implications; decision; approver; date; revisit trigger.
