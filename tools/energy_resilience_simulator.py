@@ -62,7 +62,7 @@ def simulate(rows,cfg:Config):
         elif current_run is not None: outage_runs.append(current_run); current_run=None
         steps.append({"timestamp":r["timestamp"],"grid_available":grid,"soc_kwh":round(soc,5),"pv_kwh":round(pv,5),"grid_import_kwh":round(grid_import,5),"battery_discharge_kwh":round(battery_out,5),"battery_charge_kwh":round(battery_in,5),"unmet_critical_kwh":round(unmet_critical,5),"unmet_flexible_kwh":round(unmet_flexible,5)})
     if current_run is not None: outage_runs.append(current_run)
-    totals.update({"final_soc_kwh":soc,"minimum_soc_kwh":floor,"critical_service_met":totals["unmet_critical_kwh"]<=1e-9,"outage_events":len(outage_runs),"longest_outage_hours":max((x["hours"] for x in outage_runs),default=0.0),"worst_case_critical_service_hours_before_failure":max((x["critical_service_hours"] if x["first_critical_failure"] else x["hours"] for x in outage_runs),default=0.0)})
+    totals.update({"final_soc_kwh":soc,"minimum_soc_kwh":floor,"critical_service_met":totals["unmet_critical_kwh"]<=1e-9,"outage_events":len(outage_runs),"longest_outage_hours":max((x["hours"] for x in outage_runs),default=0.0),"worst_case_critical_service_hours_before_failure":min((x["critical_service_hours"] if x["first_critical_failure"] else x["hours"] for x in outage_runs),default=0.0)})
     return {"model":"WLL energy resilience screening 0.1.0","warning":"Not electrical design, battery/inverter sizing, protection coordination, fire-safety assessment or guaranteed autonomy. Input intervals must be equal duration.","configuration":cfg.__dict__,"totals":totals,"outage_runs":outage_runs,"steps":steps}
 def sensitivity(rows,cfg):
     cases=[]
@@ -76,6 +76,8 @@ def self_test():
     x=simulate(rows,Config(3,1,.25,1,1,10,1,1))
     assert x["totals"]["unmet_critical_kwh"]==0 and x["totals"]["unmet_flexible_kwh"]>0
     assert x["totals"]["outage_hours"]==2 and x["outage_runs"][0]["hours"]==2
+    short=simulate(rows,Config(1,1,.25,1,1,10,10,1))
+    assert short["totals"]["worst_case_critical_service_hours_before_failure"]==0
     pv=simulate([{"timestamp":"p","total_load_kwh":"0.5","critical_load_kwh":"0.3","pv_kwh":"1.0","grid_available":"0"}],Config(2,.5,.1,1,1,10,10,1))
     assert abs(pv["totals"]["battery_charge_kwh"]-.5)<1e-9
     try: simulate(rows,Config(1,1,.2,0.0,.95,0,0,1))
