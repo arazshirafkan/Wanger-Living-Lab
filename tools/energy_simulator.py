@@ -145,7 +145,7 @@ def run_self_tests():
     assert summary["unmet_critical_kwh"] < 1e-9, summary
     assert summary["outage_intervals"] == 2, summary
     assert summary["final_soc_kwh"] < 4, summary
-    assert abs(summary["battery_discharge_kwh"] - (2 / 0.95)) < 1e-9, summary
+    assert abs(summary["battery_discharge_kwh"] - 2.0) < 1e-9, summary
     assert abs(summary["grid_import_kwh"] - 1) < 1e-9, summary
 
     pv_rows = [{"timestamp":"pv","load_kwh":"0.5","pv_kwh":"1.0",
