@@ -1,0 +1,36 @@
+# Roadmap
+Status: PROPOSED. Stages advance only when evidence and approvals are ready.
+
+## Stage 0 — Foundation (current)
+Establish charter, principles, terminology and document governance. Create system context, stakeholder map, initial hazard register and owner-absence scenarios.
+Exit: owner review of charter, principles and priority scenarios.
+
+## Stage 1 — Requirements and feasibility
+Write measurable functional and non-functional requirements. Define criticality tiers, safe states, recovery targets and privacy boundaries. Research applicable standards and local regulatory questions once jurisdiction is known. Estimate lifecycle cost and maintenance effort.
+Exit: reviewed requirements baseline and feasibility report.
+
+## Stage 2 — Digital architecture and simulations
+Model energy demand and generation using realistic load profiles. Model water balances and storage. Model greenhouse climate and seasonal conditions. Model aquaponics only after species, scale and husbandry expertise are identified.
+Exit: documented models, assumptions, sensitivity analysis and validation plan.
+
+## Stage 3 — Bench-scale experiments
+Build small, isolated, non-life-critical prototypes. Test local automation and manual override. Conduct power, network, sensor and controller failure drills. Complete safety review before each experiment.
+Exit: repeatable tests and operating procedures.
+
+## Stage 4 — Integrated pilot
+Integrate only proven subsystems. Verify interfaces, alarms, access control, backups and recovery. Conduct caregiver usability tests.
+Exit: hazard controls verified; unresolved risks accepted or blocked.
+
+## Stage 5 — Site-specific design
+Confirm country, local authority, climate, geology, utilities, water, access and legal constraints. Engage licensed architects and engineers. Produce coordinated drawings, specifications and cost plan.
+Exit: professional design review and explicit construction authorization.
+
+## Stage 6 — Construction and commissioning
+Build in independently testable packages. Commission and document each subsystem. Train residents and backup caregivers. Maintain as-built records and spares.
+Exit: commissioning evidence and operational readiness review.
+
+## Stage 7 — Operations and continuous improvement
+Preventive maintenance, drills, incident reviews and annual cost review. Change control and lifecycle replacement planning. Retire unsafe or uneconomic systems.
+
+## Gate rule
+No stage advances solely because a calendar date has arrived. Safety, evidence, budget and owner approval are mandatory gates.
