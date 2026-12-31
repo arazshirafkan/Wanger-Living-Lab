@@ -154,20 +154,26 @@ def run_self_tests():
     pv_summary, _ = simulate(pv_rows, pv_cfg)
     assert abs(pv_summary["battery_charge_kwh"] - 0.5) < 1e-9, pv_summary
 
+    invalid_cases = [
+        ("negative energy", "t1,-1,0,0,0"),
+        ("critical exceeds total", "t1,1,0,0,2"),
+        ("invalid grid flag", "t1,1,0,2,0")
+    ]
     with tempfile.TemporaryDirectory() as tmp:
-        path = Path(tmp) / "bad.csv"
-        path.write_text(
-            "timestamp,load_kwh,pv_kwh,grid_available,critical_load_kwh\n"
-            "t1,1,0,0,2\n", encoding="utf-8"
-        )
-        try:
-            load_rows(path)
-        except ValueError:
-            pass
-        else:
-            raise AssertionError("critical-load validation failed")
+        for index, (label, data_row) in enumerate(invalid_cases):
+            path = Path(tmp) / f"bad-{index}.csv"
+            path.write_text(
+                "timestamp,load_kwh,pv_kwh,grid_available,critical_load_kwh\\n"
+                + data_row + "\\n", encoding="utf-8"
+            )
+            try:
+                load_rows(path)
+            except ValueError:
+                pass
+            else:
+                raise AssertionError(f"{label} validation failed")
 
-    print("SELF-TEST PASS: outage discharge, grid import, PV charging during outage, CSV validation")
+    print("SELF-TEST PASS: outage discharge, grid import, PV charging during outage, negative-energy/critical-load/grid-flag CSV validation")
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
