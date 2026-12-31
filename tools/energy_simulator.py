@@ -7,7 +7,7 @@ Optional: scenario (e.g. winter/summer). One row is one equal-duration interval.
 No third-party packages. This is not an electrical design or certification tool.
 """
 from __future__ import annotations
-import argparse, csv, json, math, sys
+import argparse, csv, json, sys, tempfile
 from collections import defaultdict
 from dataclasses import dataclass, asdict
 from pathlib import Path
@@ -64,7 +64,6 @@ def simulate(rows, cfg: Config):
 
     soc = cfg.battery_kwh * cfg.initial_soc
     floor = cfg.battery_kwh * cfg.minimum_soc
-    usable = max(0.0, soc - floor)
     totals = defaultdict(float)
     steps = []
     peak_unmet_critical_kw = 0.0
@@ -114,7 +113,6 @@ def simulate(rows, cfg: Config):
             charge_limit = cfg.max_charge_kw * cfg.interval_hours
             battery_in = min(pv_surplus, charge_limit, max(0.0, cfg.battery_kwh - soc) / cfg.charge_efficiency)
             soc += battery_in * cfg.charge_efficiency
-            totals["battery_charge_kwh"] += battery_in
         totals["pv_kwh"] += pv
         totals["load_kwh"] += load
         totals["critical_load_kwh"] += critical
@@ -143,20 +141,32 @@ def run_self_tests():
         {"timestamp":"t2","load_kwh":"1","pv_kwh":"0","grid_available":"0","critical_load_kwh":"1"},
         {"timestamp":"t3","load_kwh":"1","pv_kwh":"0","grid_available":"1","critical_load_kwh":"1"}
     ]
-    summary, steps = simulate(rows, cfg)
+    summary, _ = simulate(rows, cfg)
     assert summary["unmet_critical_kwh"] < 1e-9, summary
     assert summary["outage_intervals"] == 2, summary
     assert summary["final_soc_kwh"] < 4, summary
-    bad = [dict(rows[0], critical_load_kwh="2")]
-    try:
-        # Validate through equivalent CSV-shaped constraints.
-        if number(bad[0], "critical_load_kwh") > number(bad[0], "load_kwh"):
-            raise ValueError("critical exceeds total")
-    except ValueError:
-        pass
-    else:
-        raise AssertionError("critical-load validation failed")
-    print("SELF-TEST PASS: outage discharge, grid recovery, critical-load validation")
+    assert abs(summary["battery_discharge_kwh"] - (2 / 0.95)) < 1e-9, summary
+    assert abs(summary["grid_import_kwh"] - 1) < 1e-9, summary
+
+    pv_rows = [{"timestamp":"pv","load_kwh":"0.5","pv_kwh":"1.0",
+                "grid_available":"0","critical_load_kwh":"0.3"}]
+    pv_summary, _ = simulate(pv_rows, cfg)
+    assert abs(pv_summary["battery_charge_kwh"] - 0.5) < 1e-9, pv_summary
+
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / "bad.csv"
+        path.write_text(
+            "timestamp,load_kwh,pv_kwh,grid_available,critical_load_kwh\n"
+            "t1,1,0,0,2\n", encoding="utf-8"
+        )
+        try:
+            load_rows(path)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("critical-load validation failed")
+
+    print("SELF-TEST PASS: outage discharge, grid import, PV charging during outage, CSV validation")
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
