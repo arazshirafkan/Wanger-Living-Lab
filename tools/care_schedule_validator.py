@@ -57,7 +57,7 @@ def maximum_matching(demands,resources):
                 resource_to_demand[rid]=di
                 return True
         return False
-    order=sorted(range(len(demands)),key=lambda i:(len(demands[i]["candidates"]),0 if demands[i]["guardian_required"] else 1,demands[i]["priority"],demands[i]["slot_id"]))
+    order=sorted(range(len(demands)),key=lambda i:(0 if demands[i]["guardian_required"] else 1,len(demands[i]["candidates"]),demands[i]["priority"],demands[i]["slot_id"]))
     for di in order: visit(di,set())
     return {di:rid for rid,di in resource_to_demand.items()}
 def validate(tasks,availability):
