@@ -21,7 +21,7 @@ python tools/climate_simulator.py --self-test
 Synthetic end-to-end examples:
 ```bash
 python tools/energy_resilience_simulator.py tools/data/energy-resilience-sample.csv --battery-kwh 12 --interval-hours 1 --sensitivity --output /tmp/energy-resilience.json
-python tools/care_coverage_simulator.py tools/data/care-coverage-sample.csv --output /tmp/care-coverage.json
+python tools/care_coverage_simulator.py tools/data/care-coverage-sample.csv --role-capacity-csv tools/data/role-capacity-sample.csv --output /tmp/care-coverage.json
 ```
 
-Sample data is synthetic and must not be presented as site evidence. Replace it with measured or authoritative local data and document every assumption. The care model uses abstract roles only; it is not a legal guardian roster, 24/7 schedule or confirmed provider capacity. See the [energy method](../engineering/energy/energy-resilience-simulator-method.md) and [continuity capacity model](../engineering/continuity/continuity-capacity-and-cost-model.md).
+Sample data is synthetic and must not be presented as site evidence. Replace it with measured or authoritative local data and document every assumption. The care model uses abstract roles and scenario-level shared weekly capacity only; it is not a legal guardian roster, 24/7 schedule or confirmed provider capacity. See the [energy method](../engineering/energy/energy-resilience-simulator-method.md) and [continuity capacity model](../engineering/continuity/continuity-capacity-and-cost-model.md).

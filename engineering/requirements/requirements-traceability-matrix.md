@@ -147,7 +147,7 @@ No requirement becomes VERIFIED through the addition of a planned test case. Ver
 | Requirement family | New evidence | Status / limitation |
 |---|---|---|
 | WLL-ENE-001..010 | `tools/energy_resilience_simulator.py`; `tools/data/energy-resilience-sample.csv`; `engineering/energy/energy-resilience-simulator-method.md` | Software screening only; synthetic data; site load, battery/inverter data and professional review pending |
-| WLL-CONT-001..014 | `tools/care_coverage_simulator.py`; `engineering/continuity/continuity-capacity-and-cost-model.md`; `operations/absence-coverage-scenarios.md` | Role placeholders only; actual guardian, caregiver and provider availability unconfirmed |
+| WLL-CONT-001..014 | `tools/care_coverage_simulator.py`; `tools/data/role-capacity-sample.csv`; `engineering/continuity/continuity-capacity-and-cost-model.md`; `operations/absence-coverage-scenarios.md` | Shared weekly role capacity modeled with synthetic values; actual guardian, caregiver and provider availability unconfirmed; scheduling/overnight/leave/fatigue validation pending |
 | WLL-MNT-001..005 | `engineering/maintenance/asset-lifecycle-and-spares-template.md`; `docs/13-maintenance/maintenance-economics.md` | Template only; no selected asset, service contract or spare stock |
 | WLL-NFR-009 | Energy/care model outputs and lifecycle template | Illustrative cost/energy screening; measured data and actual quotes pending |
 

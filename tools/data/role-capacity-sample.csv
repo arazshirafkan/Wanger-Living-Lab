@@ -1,0 +1,15 @@
+scenario,role,available_hours_week
+parent_a_absent,parent_b,35
+parent_a_absent,trusted_guardian,35
+parent_a_absent,care_provider,20
+parent_a_absent,maintenance_contractor,4
+parent_a_absent,qualified_technician,2
+parent_b_absent,parent_a,35
+parent_b_absent,trusted_guardian,35
+parent_b_absent,care_provider,20
+parent_b_absent,maintenance_contractor,4
+parent_b_absent,qualified_technician,2
+both_parents_absent,trusted_guardian,35
+both_parents_absent,care_provider,20
+both_parents_absent,maintenance_contractor,4
+both_parents_absent,qualified_technician,2

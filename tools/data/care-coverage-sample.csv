@@ -1,7 +1,7 @@
-task_id,domain,required_hours_week,primary_role,primary_capacity_hours_week,backup_role,backup_capacity_hours_week,external_hours_week,external_cost_per_hour,criticality,guardian_required
-CARE-CHILD,child_supervision,35,parent_a,35,trusted_guardian,35,0,0,critical,1
-CARE-ANIMAL,animal_daily_observation,7,parent_b,7,care_provider,7,7,18,critical,0
-CARE-GREENHOUSE,greenhouse_routine,5,parent_a,5,care_provider,5,5,20,high,0
-MAINT-HOME,home_maintenance,4,parent_a,4,maintenance_contractor,0,4,35,normal,0
-MAINT-ENERGY,energy_system_check,2,parent_b,2,qualified_technician,0,2,60,high,0
-CARE-FOOD,food_and_household,10,parent_b,10,care_provider,10,10,18,high,0
+task_id,domain,required_hours_week,primary_role,backup_role,backup_hourly_cost,criticality,guardian_required
+CARE-CHILD,child_supervision,35,parent_a,trusted_guardian,0,critical,1
+CARE-ANIMAL,animal_daily_observation,7,parent_b,care_provider,18,critical,0
+CARE-GREENHOUSE,greenhouse_routine,5,parent_a,care_provider,20,high,0
+MAINT-HOME,home_maintenance,4,parent_a,maintenance_contractor,35,normal,0
+MAINT-ENERGY,energy_system_check,2,parent_b,qualified_technician,60,high,0
+CARE-FOOD,food_and_household,10,parent_b,care_provider,18,high,0

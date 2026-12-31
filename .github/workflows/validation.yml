@@ -42,4 +42,4 @@ jobs:
       - name: Run energy resilience sample with sensitivity
         run: python tools/energy_resilience_simulator.py tools/data/energy-resilience-sample.csv --battery-kwh 12 --interval-hours 1 --sensitivity --output /tmp/energy-resilience.json
       - name: Run care coverage sample
-        run: python tools/care_coverage_simulator.py tools/data/care-coverage-sample.csv --output /tmp/care-coverage.json
+        run: python tools/care_coverage_simulator.py tools/data/care-coverage-sample.csv --role-capacity-csv tools/data/role-capacity-sample.csv --output /tmp/care-coverage.json

@@ -3,7 +3,7 @@
 ## 2026-12-31 — Energy resilience, care coverage and lifecycle planning
 - Added a chronological energy resilience screening simulator with critical-load-first service, flexible load shedding, battery reserve, PV charging and a 12-case battery/PV sensitivity sweep.
 - Added synthetic energy outage sample data and a method/limitations document; no site-specific autonomy or equipment sizing is claimed.
-- Added a privacy-safe weekly care and maintenance coverage simulator for one-parent and both-parents-absent scenarios, with guardian-required task safeguards and a 26-week cost proxy.
+- Added a privacy-safe weekly care and maintenance coverage simulator for one-parent and both-parents-absent scenarios, with guardian-required task safeguards, shared weekly role capacity across tasks and a 26-week cost proxy. A scenario-specific role-capacity CSV was added; actual availability and legal status remain unconfirmed.
 - Added abstract role-only sample data, six-month absence tabletop scenarios, and an asset lifecycle/spares template.
 - Expanded CI to compile and self-test both tools and execute both sample workflows.
 - Updated README, roadmap, VVP, RTM and maintenance economics documentation. All inputs are synthetic; shared-person scheduling, real provider availability, legal guardianship, measured site data and professional validation remain open.

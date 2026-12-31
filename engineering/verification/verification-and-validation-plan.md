@@ -119,8 +119,8 @@ Tool: `tools/care_coverage_simulator.py`; method: `engineering/continuity/contin
 - Run `python tools/care_coverage_simulator.py --self-test`.
 - Run the synthetic sample and inspect all three absence scenarios and 26-week cost proxies.
 - Confirm guardian-required tasks cannot be outsourced when no guardian role is available.
-- Confirm task-level primary/backup capacity and external service capacity are applied.
-- Current model does not enforce shared-person capacity across tasks, concurrency, overnight coverage, leave, fatigue or confirmed provider availability. It is not proof of a real care schedule.
+- Confirm shared role capacities are consumed across tasks in critical/high/normal priority order, with task ID as a deterministic tie-breaker.
+- Current model enforces shared weekly capacity per abstract role, but does not enforce concurrent scheduling, overnight coverage, leave, rest, fatigue or confirmed provider availability. It is not proof of a real care schedule.
 - Validate private role availability, legal guardianship, service contracts and animal-care coverage with the responsible adults and qualified local professionals.
 
 ## 17. Lifecycle cost and absence continuity review
