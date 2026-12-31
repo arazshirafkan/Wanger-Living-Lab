@@ -1,0 +1,6 @@
+date,rainfall_mm,rain_event_id,nonpotable_demand_l,potable_demand_l,aquaponics_makeup_l
+2026-01-01,12,event-1,120,240,8
+2026-01-02,4,event-1,130,240,5
+2026-01-03,0,,110,240,4
+2026-01-04,8,event-2,125,240,6
+2026-01-05,0,,140,240,5
