@@ -11,7 +11,7 @@ Still open: owner/co-owner review; qualified safety/electrical review; jurisdict
 Exit: reviewed requirements baseline, site-independent risk review, and approved feasibility plan. No procurement or construction authorization.
 
 ## Stage 2 — Digital architecture and simulations
-Model energy demand and generation using realistic load profiles. Model water balances and storage. Model greenhouse climate and seasonal conditions. Model aquaponics only after species, scale and husbandry expertise are identified.
+Run the standard-library energy simulator against synthetic test data, then replace it with measured/sourced 15-minute or hourly winter/summer profiles. Perform sensitivity runs for grid outage, low solar, end-of-life battery, PV loss and load-shed failure. Model water balances and storage. Model greenhouse climate and seasonal conditions. Model aquaponics only after species, scale and husbandry expertise are identified.
 Exit: documented models, assumptions, sensitivity analysis and validation plan.
 
 ## Stage 3 — Bench-scale experiments

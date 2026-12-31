@@ -5,19 +5,19 @@ This matrix links each requirement to a design domain, hazard themes and intende
 
 | Requirement ID | Design domain | Hazard linkage | Verification | Evidence artifact |
 |---|---|---|---|---|
-| WLL-CONT-001 | Continuity | H-008 | D | Caregiver scenario report |
+| WLL-CONT-001 | Continuity | H-008 | D | Caregiver scenario report; family/caregiver handbook usability test |
 | WLL-CONT-002 | Continuity | H-008 | R/D | Absence scenario pack |
 | WLL-CONT-003 | Family/Continuity | H-008 | R | Private guardianship plan review |
-| WLL-CONT-004 | Operations | H-002,H-003,H-005,H-006,H-009 | R/D | Procedure set and drill records |
-| WLL-CONT-005 | Continuity | H-008 | R/D | Role coverage and training log |
+| WLL-CONT-004 | Operations | H-002,H-003,H-005,H-006,H-009 | R/D | Procedure set, family/caregiver handbook and drill records |
+| WLL-CONT-005 | Continuity | H-008,H-022 | R/D | Role coverage, explicit handover acceptance, caregiver handbook and training log |
 | WLL-CONT-006 | Security/Operations | H-007 | T | Caregiver permission test |
 | WLL-CONT-007 | Smart Home | H-006,H-010 | D | Status summary test |
-| WLL-CONT-008 | Operations | H-006 | I | Offline/printed pack inspection |
-| WLL-CONT-009 | Operations | H-001,H-002,H-003,H-005 | D | Caregiver usability report |
+| WLL-CONT-008 | Operations | H-006 | I | Offline/printed pack inspection; family/caregiver handbook |
+| WLL-CONT-009 | Operations | H-001,H-002,H-003,H-005 | D | Caregiver usability report against family/caregiver handbook |
 | WLL-RES-001 | All critical domains | H-001 to H-010 | A/T | Hazard analysis and failure test records |
 | WLL-RES-002 | Architecture | H-006,H-010 | A/T | Dependency and outage test |
 | WLL-RES-003 | Hardware/Operations | H-001,H-002,H-003,H-005 | I/D | Manual override inspection |
-| WLL-RES-004 | Architecture | H-001 to H-010 | A | FMEA and dependency graph |
+| WLL-RES-004 | Architecture | H-001 to H-024 | A | FMEA-001 and common-cause dependency analysis |
 | WLL-RES-005 | Operations | H-002,H-003,H-005,H-006 | D | Recovery drill |
 | WLL-RES-006 | Energy | H-001,H-002,H-005 | T | Load-shed test |
 | WLL-RES-007 | Alerts/Continuity | H-002,H-003,H-005,H-009 | T | Alarm escalation test |
@@ -33,7 +33,7 @@ This matrix links each requirement to a design domain, hazard themes and intende
 | WLL-ENE-003 | Electrical | H-001 | P | Licensed design/inspection certificate |
 | WLL-ENE-004 | Energy | H-001,H-002,H-005 | A/T | Outage and fault commissioning records |
 | WLL-ENE-005 | Energy/Data | H-007 | D/R | Metering and privacy review |
-| WLL-ENE-006 | Energy | H-001,H-002 | A | Reproducible energy model |
+| WLL-ENE-006 | Energy | H-001,H-002,H-011,H-012,H-013,H-014,H-015 | A/T | Python energy simulator, CSV input evidence, seasonal scenario outputs and independent model review |
 | WLL-WAT-001 | Plumbing | H-004 | P/I | Plumbing design and inspection |
 | WLL-WAT-002 | Water | H-004 | I | Label and separation inspection |
 | WLL-WAT-003 | Water | H-003 | T | Leak/overflow test |

@@ -39,13 +39,16 @@ The project may eventually cover smart-home control, local computing and AI, ene
 - [Requirements Traceability Matrix (RTM)](engineering/requirements/requirements-traceability-matrix.md).
 - [Verification and Validation Plan](engineering/verification/verification-and-validation-plan.md).
 - [Open Decisions and Assumptions](engineering/requirements/open-decisions-and-assumptions.md).
+- [Common-cause dependency analysis](engineering/architecture/common-cause-dependency-analysis.md).
+- [Family and caregiver operations handbook](operations/family-and-caregiver-handbook.md).
+- [Energy simulation tool and sample data](tools/README.md).
 - [Hazard register](engineering/failure-analysis/initial-hazard-register.md) and [FMEA-001](engineering/failure-analysis/FMEA-001-initial-failure-mode-and-effects-analysis.md).
 - [Failure drill plan](engineering/failure-analysis/failure-drill-plan.md).
 - [Continuity architecture and absence scenarios](docs/02-continuity-system/continuity-architecture-and-scenarios.md).
 - [Energy resilience architecture](docs/05-energy/energy-resilience-architecture.md), [load inventory template](engineering/energy/load-inventory-template.md) and [energy sizing method](engineering/energy/energy-sizing-workbook-method.md).
-- [Operations and continuity](operations/).
+- [Operations and continuity](operations/), including the [family and caregiver handbook](operations/family-and-caregiver-handbook.md).
 - [Research register](research/).
-- [Simulation workspace](simulations/).
+- [Simulation workspace](simulations/) and [energy simulator](tools/README.md).
 
 ## Document maturity labels
 
@@ -77,7 +80,7 @@ Life-safety systems, electrical installations, potable-water systems, structural
 
 ## Current next step
 
-Review the SRS, FMEA, continuity scenarios and energy assumptions with the co-owner and qualified professionals. Populate the load inventory only after a real site and equipment list exist. Do not select hardware or begin construction before the requirements and safety gates are satisfied.
+Review the SRS, FMEA, common-cause dependency analysis, continuity scenarios and caregiver handbook with the co-owner and qualified professionals. Run the energy simulator's self-test, then populate it only with sourced or measured seasonal load/PV data after a real site and equipment list exist. Do not select hardware or begin construction before the requirements and safety gates are satisfied.
 
 ---
 **Repository:** `arazshirafkan/Wanger-Living-Lab`  

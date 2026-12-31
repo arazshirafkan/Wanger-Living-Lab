@@ -1,4 +1,4 @@
-# Changelog
+# Changelog\n\n## 2026-12-31 — Dependency analysis, energy simulator and caregiver handbook\n- Added a common-cause dependency map and 14 shared-dependency failure themes linked to the existing hazard register and FMEA.\n- Added a plain-language family/caregiver operations handbook template with handover acceptance, failure cards, outage guidance and private-data boundaries.\n- Added a dependency-free Python energy screening simulator, CSV input contract, synthetic winter/summer demonstration data and run instructions.\n- Added simulator self-tests and explicit limitations; no equipment sizing, electrical design or safety verification is claimed.\n- Updated README, roadmap and RTM to link new artifacts and map existing requirements to evidence.\n- All content remains proposed; no site data, hardware purchase, deployment or installation is authorized.\n\n# Changelog
 
 ## 2026-12-31 — FMEA, continuity and energy architecture
 - Added FMEA-001 with 24 preliminary failure modes, S/O/D scoring, RPN caveats and risk-acceptance rules.
