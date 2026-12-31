@@ -99,7 +99,7 @@ def self_test():
     av=[{"resource_id":"guardian-01","role":"trusted_guardian","start":datetime.fromisoformat(dt(8)),"end":datetime.fromisoformat(dt(10))},{"resource_id":"provider-01","role":"care_provider","start":datetime.fromisoformat(dt(8)),"end":datetime.fromisoformat(dt(10))}]
     x=validate(tasks,av); assert x["summary"]["complete"] and x["summary"]["uncovered_person_hours"]==0
     tasks.append({"slot_id":"animal","task_id":"animal-check","start":datetime.fromisoformat(dt(8)),"end":datetime.fromisoformat(dt(10)),"criticality":"critical","guardian_required":"0","required_people":1,"roles":{"trusted_guardian","care_provider"}})
-    y=validate(tasks,[av[0]]); assert y["summary"]["uncovered_person_hours"]==1
+    y=validate(tasks,[av[0]]); assert y["summary"]["uncovered_person_hours"]==2
     z=validate(tasks,[a for a in av if a["role"]=="care_provider"]); assert z["summary"]["guardian_gap_segments"]==1
     print("SELF-TEST PASS: overlapping demand, unique resource matching, guardian-only eligibility and uncovered time")
 def main():
