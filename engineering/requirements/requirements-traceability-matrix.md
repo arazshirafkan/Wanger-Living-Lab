@@ -120,3 +120,23 @@ Open traceability gaps: formal hazard IDs for family/privacy/economic requiremen
 
 ## Change rule
 When a requirement changes, update this matrix in the same change set. When a new hazard is added, assess all linked requirements. When a test fails, open a defect and keep the requirement unverified until retest passes.
+
+
+## Supplementary continuity evidence mapping (2026-12-31)
+
+The following artifacts extend, but do not replace, the primary evidence references above:
+
+| Requirement family | Supplementary evidence | Current status |
+|---|---|---|
+| WLL-CONT-001..014 | `engineering/failure-analysis/combined-outage-response-matrix.md`; `engineering/failure-analysis/failure-drill-plan.md` DR-007, DR-008, DR-012, DR-017, DR-022, DR-023 | Proposed; tabletop/drill execution pending |
+| WLL-RES-001..012 | Combined outage response matrix OR-001..OR-016; common-cause scenarios CC-S01..CC-S15 | Analysis drafted; safe tests and professional review pending |
+| WLL-HOM-001..008 | DR-001, DR-002, DR-015, DR-016, DR-018; architecture acceptance checks | Software CI does not verify physical controller independence |
+| WLL-ENE-001..010 | DR-006, DR-013, DR-014; OR-001..OR-004 | Site load data and qualified electrical review pending |
+| WLL-WAT-001..007 | DR-019; OR-009 | Site plumbing design, water-quality evidence and professional inspection pending |
+| WLL-CLM-001..005 | DR-021; OR-004, OR-011 | Site sensors, calibrated data and HVAC/building-services review pending |
+| WLL-AQU-001..004 | DR-009, DR-020; OR-010 | Empty-rig tests only; no live-animal test or stocking approval |
+| WLL-ANI-001..004 | DR-010, DR-022, DR-023; OR-012, OR-013 | Private care roster, welfare review and human handover evidence pending |
+| WLL-SEC-001..005 | DR-005, DR-024, DR-025; OR-006, OR-014, OR-016 | Isolated security/restore testing pending |
+| WLL-MNT-001..005 | DR-005, DR-011, DR-024; recovery gate in combined matrix | Asset register, service contracts and restore drill pending |
+
+No requirement becomes VERIFIED through the addition of a planned test case. Verification status remains NOT VERIFIED until the relevant test is executed and evidence reviewed.
