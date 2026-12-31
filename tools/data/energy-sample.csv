@@ -1,9 +1,0 @@
-timestamp,scenario,load_kwh,pv_kwh,grid_available,critical_load_kwh
-2026-01-15T00:00,winter-demo,0.55,0.00,1,0.35
-2026-01-15T06:00,winter-demo,0.70,0.02,0,0.45
-2026-01-15T12:00,winter-demo,0.85,0.35,0,0.50
-2026-01-15T18:00,winter-demo,1.10,0.00,0,0.65
-2026-07-15T00:00,summer-demo,0.50,0.00,1,0.32
-2026-07-15T06:00,summer-demo,0.65,0.10,1,0.40
-2026-07-15T12:00,summer-demo,0.95,1.20,1,0.52
-2026-07-15T18:00,summer-demo,1.00,0.15,0,0.60

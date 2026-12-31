@@ -1,0 +1,36 @@
+name: Repository validation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python-validation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile Python sources
+        run: python -m compileall -q tools
+      - name: Run energy model self-test
+        run: python tools/energy_simulator.py --self-test
+      - name: Run water model self-test
+        run: python tools/water_balance_simulator.py --self-test
+      - name: Run climate model self-test
+        run: python tools/climate_simulator.py --self-test
+      - name: Run water sample end-to-end
+        run: python tools/water_balance_simulator.py tools/data/water-sample.csv --roof-area-m2 80 --tank-capacity-l 2000 --output /tmp/water-result.json
+      - name: Run climate house sample end-to-end
+        run: python tools/climate_simulator.py tools/data/climate-sample.csv --zone house --output /tmp/climate-house.json
+      - name: Run climate greenhouse sample end-to-end
+        run: python tools/climate_simulator.py tools/data/climate-sample.csv --zone greenhouse --output /tmp/climate-greenhouse.json

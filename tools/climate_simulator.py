@@ -117,7 +117,8 @@ def main():
     if a.self_test:self_test();return 0
     if not a.csv_file:p.error("csv_file required unless --self-test")
     cfg={k:getattr(a,k) for k in ("interval_hours","volume_m3","thermal_mass_kwh_per_k","initial_indoor_temp_c","initial_indoor_rh_pct","envelope_ua_w_k","ventilation_ach","solar_gain_factor","heating_setpoint_c","cooling_setpoint_c","heating_capacity_kw","cooling_capacity_kw","heating_cop","cooling_cop","rh_upper_limit_pct","dehumidification_capacity_kg_h","surface_temp_margin_c")}
-    if cfg["heating_cop"]<=0 or cfg["cooling_cop"]<=0 or not 0<=cfg["initial_indoor_rh_pct"]<=100 or not 0<cfg["rh_upper_limit_pct"]<=100: raise ValueError("Invalid COP or RH settings")\n    if min(cfg["envelope_ua_w_k"],cfg["ventilation_ach"],cfg["heating_capacity_kw"],cfg["cooling_capacity_kw"],cfg["dehumidification_capacity_kg_h"],cfg["surface_temp_margin_c"],cfg["solar_gain_factor"])<0: raise ValueError("UA, ventilation, capacities, surface margin and solar factor cannot be negative")
+    if cfg["heating_cop"]<=0 or cfg["cooling_cop"]<=0 or not 0<=cfg["initial_indoor_rh_pct"]<=100 or not 0<cfg["rh_upper_limit_pct"]<=100: raise ValueError("Invalid COP or RH settings")
+    if min(cfg["envelope_ua_w_k"],cfg["ventilation_ach"],cfg["heating_capacity_kw"],cfg["cooling_capacity_kw"],cfg["dehumidification_capacity_kg_h"],cfg["surface_temp_margin_c"],cfg["solar_gain_factor"])<0: raise ValueError("UA, ventilation, capacities, surface margin and solar factor cannot be negative")
     rows=read_rows(a.csv_file)
     if a.zone: rows=[r for r in rows if r["zone"]==a.zone]
     if not rows: raise ValueError("No input rows for selected zone")
