@@ -6,6 +6,8 @@
 - Added energy resilience architecture, load inventory template and sizing workbook method.
 - Added controlled failure-drill plan and expanded hazard register to 24 linked hazard IDs.
 - Updated SRS to v0.2.0 and added continuity, risk engineering and energy requirements; updated RTM.
+- Linked the detailed continuity and energy architectures from the concise domain overview documents.
+- Updated roadmap to distinguish completed documentation from remaining owner, professional and site-specific validation.
 - No hardware selected, no equipment sized, no purchase or installation authorized; all risk ratings remain preliminary.
 
 Dates use YYYY-MM-DD.

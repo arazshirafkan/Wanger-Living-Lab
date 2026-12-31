@@ -1,6 +1,8 @@
 # Wanger Continuity System
 Status: PROPOSED · Priority: Critical
 
+Detailed scenario and role architecture: see [Continuity Architecture and Absence Scenarios](continuity-architecture-and-scenarios.md). This file remains the concise requirements summary; the linked document is the operating design.
+
 ## Objective
 Keep essential household services safe and understandable during owner absence, infrastructure failure or emergency, without pretending that a house can replace responsible humans.
 

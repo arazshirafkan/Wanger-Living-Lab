@@ -1,6 +1,8 @@
 # Energy system concept
 Status: PROPOSED · site-specific engineering required
 
+Expanded design method: see [Energy Resilience Architecture](energy-resilience-architecture.md), [Load Inventory Template](../../engineering/energy/load-inventory-template.md) and [Energy Sizing Workbook Method](../../engineering/energy/energy-sizing-workbook-method.md). This concept is retained as a short overview; no sizing or hardware choice is approved.
+
 ## Design objective
 Provide safe, economical energy with transparent priorities and predictable behavior during grid outages.
 

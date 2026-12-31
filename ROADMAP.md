@@ -5,9 +5,10 @@ Status: PROPOSED. Stages advance only when evidence and approvals are ready.
 Establish charter, principles, terminology and document governance. Create system context, stakeholder map, initial hazard register, FMEA, continuity architecture and energy-resilience methodology.
 Exit: owner/co-owner review of charter, FMEA priorities, absence scenarios and unresolved assumptions.
 
-## Stage 1 — Requirements and feasibility
-Write measurable functional and non-functional requirements. Define criticality tiers, safe states, recovery targets and privacy boundaries. Research applicable standards and local regulatory questions once jurisdiction is known. Estimate lifecycle cost and maintenance effort.
-Exit: reviewed requirements baseline and feasibility report.
+## Stage 1 — Requirements and feasibility (documentation baseline drafted)
+Completed at document level: SRS-001 v0.2.0; RTM; initial 24-mode FMEA; 24-entry hazard register; continuity architecture for founder absence, one-adult unavailability and both-adults-unavailable scenarios; energy resilience architecture and sizing method; initial safe failure-drill catalogue.
+Still open: owner/co-owner review; qualified safety/electrical review; jurisdiction and site selection; quantified response/autonomy targets; measured load inventory; validated models; lifecycle cost estimates.
+Exit: reviewed requirements baseline, site-independent risk review, and approved feasibility plan. No procurement or construction authorization.
 
 ## Stage 2 — Digital architecture and simulations
 Model energy demand and generation using realistic load profiles. Model water balances and storage. Model greenhouse climate and seasonal conditions. Model aquaponics only after species, scale and husbandry expertise are identified.
