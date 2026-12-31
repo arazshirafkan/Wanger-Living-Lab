@@ -1,4 +1,15 @@
-# Changelog\n\n## 2026-12-31 — Energy resilience, care coverage and lifecycle planning\n- Added a chronological energy resilience screening simulator with critical-load-first service, flexible load shedding, battery reserve, PV charging and a 12-case battery/PV sensitivity sweep.\n- Added synthetic energy outage sample data and a method/limitations document; no site-specific autonomy or equipment sizing is claimed.\n- Added a privacy-safe weekly care and maintenance coverage simulator for one-parent and both-parents-absent scenarios, with guardian-required task safeguards and a 26-week cost proxy.\n- Added abstract role-only sample data, six-month absence tabletop scenarios, and an asset lifecycle/spares template.\n- Expanded CI to compile and self-test both tools and execute both sample workflows.\n- Updated README, roadmap, VVP, RTM and maintenance economics documentation. All inputs are synthetic; shared-person scheduling, real provider availability, legal guardianship, measured site data and professional validation remain open.\n- No hardware purchase, paid service, deployment, DNS change or construction authorization.\n\n## 2026-12-31 — Water, climate and integrated digital architecture
+# Changelog
+
+## 2026-12-31 — Energy resilience, care coverage and lifecycle planning
+- Added a chronological energy resilience screening simulator with critical-load-first service, flexible load shedding, battery reserve, PV charging and a 12-case battery/PV sensitivity sweep.
+- Added synthetic energy outage sample data and a method/limitations document; no site-specific autonomy or equipment sizing is claimed.
+- Added a privacy-safe weekly care and maintenance coverage simulator for one-parent and both-parents-absent scenarios, with guardian-required task safeguards and a 26-week cost proxy.
+- Added abstract role-only sample data, six-month absence tabletop scenarios, and an asset lifecycle/spares template.
+- Expanded CI to compile and self-test both tools and execute both sample workflows.
+- Updated README, roadmap, VVP, RTM and maintenance economics documentation. All inputs are synthetic; shared-person scheduling, real provider availability, legal guardianship, measured site data and professional validation remain open.
+- No hardware purchase, paid service, deployment, DNS change or construction authorization.
+
+## 2026-12-31 — Water, climate and integrated digital architecture
 - Added a water balance simulator with first-flush, tank storage/overflow, non-potable demand and strict potable/aquaponics stream separation.
 - Added a house/greenhouse climate screening simulator with separate zone runs, thermal balance, humidity, dehumidification and condensation-risk indicators.
 - Added a technology-neutral local-first digital architecture, trust zones, data classification, recovery design and initial threat model.
