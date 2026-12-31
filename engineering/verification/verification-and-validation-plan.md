@@ -54,3 +54,16 @@ Gate D: integrated failure tests and backup recovery passed.
 Gate E: professional inspections and commissioning complete.
 Gate F: caregivers trained and operations pack accepted.
 No physical deployment or animal stocking is authorized by this plan.
+
+
+## 10. Energy simulator verification
+The repository screening tool is `tools/energy_simulator.py`; its input contract and limitations are documented in `tools/README.md`.
+
+Required software checks before model use:
+- Run `python tools/energy_simulator.py --self-test` and retain the output.
+- Run the committed synthetic sample with `--interval-hours 6`; confirm separate winter-demo and summer-demo summaries.
+- Confirm invalid CSV rows (negative energy, critical load greater than total load, grid flag outside 0/1) are rejected.
+- Confirm the result reports unmet critical energy explicitly and respects the minimum battery state of charge and charge/discharge power limits.
+- Independently review energy balance and units before accepting any result.
+
+Model validation for a real site remains BLOCKED until measured or sourced time-series data, utility-meter reconciliation, battery/inverter manufacturer data, weather/yield inputs and independent engineering review are available. Synthetic sample success does not verify physical performance, electrical safety, autonomy or equipment sizing.
