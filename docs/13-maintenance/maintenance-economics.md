@@ -22,3 +22,10 @@ Annual operating cost; maintenance hours; unplanned downtime; mean time to detec
 A weekly role-based screening model and six-month absence scenarios are maintained in `engineering/continuity/continuity-capacity-and-cost-model.md` and `operations/absence-coverage-scenarios.md`. The model is deliberately privacy-safe and uses abstract roles only. It must not be used as proof of real caregiver availability or legal guardianship.
 
 Asset-level maintenance, spares, service alternatives and replacement reserves should be recorded in `engineering/maintenance/asset-lifecycle-and-spares-template.md` once actual equipment is selected. Include household labor, paid services, emergency response and replacement in lifecycle economics.
+
+
+## Evidence-based lifecycle cost model
+
+The new model at tools/lifecycle_cost_simulator.py separates cash operating expenditure from imputed household labor, includes initial capital, installation, replacement and disposal events, and makes inflation/discount assumptions explicit. Its input contract is documented in engineering/maintenance/lifecycle-cost-model-method.md. Unknown prices remain blank and are rejected rather than being silently counted as zero. The public sample is synthetic and must never be treated as a project budget.
+
+Use engineering/maintenance/operating-cost-budget-template.md to collect local evidence for utilities, water, animal care, consumables, paid care, specialist maintenance, insurance, emergency repairs and replacement reserves. Include realistic contingency and do not assume one partner provides unlimited unpaid labor.

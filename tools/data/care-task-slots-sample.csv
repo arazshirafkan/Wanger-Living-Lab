@@ -1,0 +1,4 @@
+slot_id,task_id,start_iso,end_iso,criticality,guardian_required,required_people,eligible_roles
+CHILD-01,child-supervision,2027-01-04T08:00:00+00:00,2027-01-04T10:00:00+00:00,critical,1,1,parent_a;parent_b;trusted_guardian
+ANIMAL-01,animal-observation,2027-01-04T08:00:00+00:00,2027-01-04T09:00:00+00:00,critical,0,1,parent_a;parent_b;trusted_guardian;care_provider
+GREEN-01,greenhouse-routine,2027-01-04T09:00:00+00:00,2027-01-04T10:00:00+00:00,high,0,1,parent_a;parent_b;care_provider

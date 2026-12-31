@@ -1,0 +1,3 @@
+asset_id,category,currency,quantity,capex_per_unit,installation_per_unit,annual_energy_per_unit,annual_consumables_per_unit,annual_service_per_unit,annual_paid_labor_hours,paid_labor_rate,annual_household_labor_hours,household_labor_rate,replacement_interval_years,replacement_cost_per_unit,disposal_cost_per_unit,annual_insurance_per_unit,evidence_status,evidence_reference
+DEMO-PUMP,aquaponics_demo,EUR,1,900,250,180,60,120,2,35,12,20,8,500,40,0,synthetic,illustrative-only
+DEMO-BATTERY,energy_demo,EUR,1,6000,800,0,0,90,1,45,4,20,12,3000,100,0,synthetic,illustrative-only

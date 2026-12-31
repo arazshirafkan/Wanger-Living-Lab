@@ -1,0 +1,3 @@
+resource_id,role,start_iso,end_iso
+synthetic-guardian-01,trusted_guardian,2027-01-04T08:00:00+00:00,2027-01-04T10:00:00+00:00
+synthetic-provider-01,care_provider,2027-01-04T08:00:00+00:00,2027-01-04T10:00:00+00:00

@@ -1,5 +1,5 @@
 # SRS-001 — System Requirements Specification
-Status: DRAFT · Version: 0.3.0 · Baseline date: 2026-12-31 · updated with water/climate/digital architecture models
+Status: DRAFT · Version: 0.4.0 · Baseline date: 2026-12-31 · updated with energy data provenance, time-window care and lifecycle cost controls
 Owner approval: PENDING
 Applies to: Wanger Living Lab, future site-specific family property
 
@@ -58,6 +58,7 @@ Priority: MUST, SHOULD, COULD. Safety and legal obligations supersede convenienc
 - WLL-CONT-012 [MUST, C1]: Caregiver coverage shall include routine, overnight, weekend, holiday, illness and transport contingencies as applicable; an unconfirmed notification shall never count as accepted care. Verify by roster audit and drill.
 - WLL-CONT-013 [MUST, C1]: Each C0/C1 service shall have a defined minimum viable operating mode, maximum tolerable interruption and human fallback. Verify by continuity analysis and drill.
 - WLL-CONT-014 [MUST, C1]: Household continuity shall not depend on a single caregiver, a single phone, a single cloud identity or one undocumented procedure. Verify by dependency review.
+- WLL-CONT-015 [MUST, C1]: Time-overlapping care and operational duties shall not be assigned to the same human resource beyond that resource's confirmed availability; guardian-required duties shall be covered only by an eligible responsible adult. Verify by time-window roster analysis and private handover review.
 
 ### 8.2 Resilience and degraded operation
 - WLL-RES-001 [MUST, C0]: Every C0/C1 function shall define a safe state for loss of mains power, controller, network, sensor input and external service as applicable. Verify by hazard analysis and failure tests.
@@ -96,6 +97,7 @@ Priority: MUST, SHOULD, COULD. Safety and legal obligations supersede convenienc
 - WLL-ENE-008 [MUST, C1]: Battery and PV sizing shall include seasonal scenarios, conversion losses, battery aging, temperature effects, reserve and low-generation periods. Verify by reproducible analysis.
 - WLL-ENE-009 [MUST, C0]: Grid interaction, islanding, transfer switching, battery protection, earthing and electrical installation shall be designed and commissioned by qualified professionals under applicable local rules. Verify by professional approval.
 - WLL-ENE-010 [MUST, C1]: Critical and deferrable loads shall have a documented, tested load-shed sequence and safe recovery behavior. Verify by controlled commissioning test.
+- WLL-ENE-011 [MUST, C1]: Energy-model input datasets shall record timestamp, timezone, interval duration, units, source provenance and evidence class; duplicate, unordered or inconsistent intervals shall be flagged before model use. Verify by automated data-quality checks and independent source review.
 
 ### 8.5 Water and plumbing
 - WLL-WAT-001 [MUST, C0]: Potable water shall be physically protected from cross-connection with rainwater, irrigation, aquaponics and wastewater systems. Verify by professional plumbing review and inspection.
@@ -156,6 +158,7 @@ Priority: MUST, SHOULD, COULD. Safety and legal obligations supersede convenienc
 - WLL-MNT-003 [MUST, C1]: Annual operating cost and maintenance labor shall be estimated for each major subsystem before procurement approval. Verify by lifecycle-cost analysis.
 - WLL-MNT-004 [SHOULD, C2]: Prefer interoperable, repairable components with replaceable parts and documented end-of-life paths. Verify by options appraisal.
 - WLL-MNT-005 [MUST, C1]: Backup procedures and caregiver instructions shall be exercised periodically and updated after failures, changes or incidents. Verify by drill records.
+- WLL-MNT-006 [MUST, C1]: Lifecycle cost analysis shall separately disclose cash operating costs, household labor economic cost, capital, replacement, disposal, inflation and discount assumptions; unknown values shall remain explicitly unknown rather than being silently set to zero. Verify by cost-model review and evidence audit.
 
 ## 9. Non-functional requirements
 - WLL-NFR-001 [MUST]: The design shall define measurable availability and recovery targets for each C0/C1 service before detailed design approval. Verification: analysis/review.

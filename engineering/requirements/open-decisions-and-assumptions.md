@@ -27,6 +27,11 @@ This register prevents unknown facts from silently becoming design assumptions.
 | ODC-020 | Assumption | Human care remains available for children and animals | Essential ethical/safety boundary | Must be formalized privately | REQUIRED, NOT VERIFIED |
 | ODC-021 | Input | Local daily rainfall, catchment geometry, runoff behavior and end-use demand profiles | Rainwater yield/storage feasibility | Populate water model only after region/site and meter data exist | OPEN |
 | ODC-022 | Input | Separate measured house/greenhouse temperature, humidity, ventilation, solar transmission and moisture-generation profiles | Zone-specific climate feasibility | Calibrate separate model inputs after climate/site shortlist | OPEN |
+| ODC-023 | Input | Timestamped whole-site and critical-load measurements, PV production evidence, grid outage history and meter accuracy records | Energy model validation and autonomy analysis | Collect only after a candidate site and safe metering plan exist; retain source exports privately | BLOCKED: NO SITE DATA |
+| ODC-024 | Input | Actual individual caregiver availability, accepted time windows, legal eligibility, rest and respite coverage | Prevents overlapping assignments and false continuity confidence | Co-owners and responsible adults to complete a private roster; local legal/safeguarding review | BLOCKED: PRIVATE HUMAN INPUT |
+| ODC-025 | Input | Asset quantities, supplier quotations, local tariffs, service contracts, replacement intervals, disposal and maintenance costs | Credible lifecycle cost and operating budget | Populate from selected assets and traceable local evidence | BLOCKED: NO ASSETS / QUOTES |
+| ODC-026 | Decision | Budget currency, analysis horizon, discount/inflation assumptions and household-labor valuation | Comparable and transparent lifecycle economics | Co-owners approve assumptions before any budget baseline | OPEN |
+| ODC-027 | Decision | Critical-load autonomy targets and maximum tolerable interruption by service | Battery/PV sizing and safe fallback | Define after approved load inventory and hazard review | OPEN |
 
 ## Decision record template
 Decision ID; question; options; evaluation criteria; evidence; cost and maintenance implications; safety/privacy implications; decision; approver; date; revisit trigger.

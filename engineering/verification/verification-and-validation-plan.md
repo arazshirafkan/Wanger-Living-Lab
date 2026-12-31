@@ -1,5 +1,5 @@
 # Verification and Validation Plan (VVP)
-Status: PROPOSED · Applies to SRS-001 v0.1.0
+Status: PROPOSED · Applies to SRS-001 v0.4.0
 
 ## 1. Purpose
 Define how the project will demonstrate that requirements are correctly implemented (verification) and that the resulting home meets resident and caregiver needs (validation).
@@ -128,3 +128,27 @@ Tool: `tools/care_coverage_simulator.py`; method: `engineering/continuity/contin
 - Review `engineering/maintenance/asset-lifecycle-and-spares-template.md` for actual asset records, maintenance, spares, service alternatives and replacement reserve.
 - Weekly cost times 26 is a rough six-month proxy only; quotes, travel, leave cover, emergencies, seasonal peaks, insurance, legal/professional fees and contingency are additional.
 - No legal, staffing, veterinary, engineering or financial arrangement is verified by a passing software test.
+
+
+## 18. Energy time-series data quality verification
+Tool: tools/energy_data_quality.py; method: engineering/energy/real-site-data-capture-and-quality.md.
+- Run python tools/energy_data_quality.py --self-test.
+- Run the synthetic fixture with --expected-interval-minutes 60.
+- Verify timezone-aware timestamps, strict ordering, interval length, duplicate detection, gap warnings, source identifiers and evidence classes.
+- Measured rows with non-traceable source IDs must be rejected. Gaps require review even when the tool returns a warning rather than an error.
+- Real-site validation remains BLOCKED until calibrated meter evidence, source exports, utility reconciliation, seasonal representativeness and independent review exist.
+
+## 19. Time-window human coverage verification
+Tool: tools/care_schedule_validator.py; method: engineering/continuity/time-window-care-coverage-validation.md.
+- Run python tools/care_schedule_validator.py --self-test.
+- Run the synthetic task-slot and availability fixtures; verify one resource cannot be assigned to simultaneous tasks and guardian-required tasks cannot be assigned to contractors.
+- Confirm uncovered person-hours and guardian-gap segments are reported.
+- A passing software test does not establish legal guardian status, consent, safeguarding, safe staffing ratios, rest periods, fatigue management, travel time or real availability. Real roster validation is private and remains BLOCKED.
+
+## 20. Lifecycle cost model verification
+Tool: tools/lifecycle_cost_simulator.py; method: engineering/maintenance/lifecycle-cost-model-method.md.
+- Run python tools/lifecycle_cost_simulator.py --self-test.
+- Run the synthetic sample for a 20-year horizon with sensitivity enabled.
+- Verify blank fields are rejected, mixed currencies are rejected, household labor is separated from cash expense, and replacement/disposal events are visible.
+- Independently check NPV, inflation, discount and replacement calculations.
+- Actual budget approval remains BLOCKED until asset quantities, tariffs, supplier quotes, service contracts, replacement evidence and owner-approved assumptions are available.

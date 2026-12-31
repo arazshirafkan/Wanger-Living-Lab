@@ -1,5 +1,5 @@
 # Requirements Traceability Matrix (RTM)
-Status: DRAFT · Baseline: SRS-001 v0.3.0
+Status: DRAFT · Baseline: SRS-001 v0.4.0
 
 This matrix links each requirement to a design domain, hazard themes and intended verification evidence. Hazard IDs refer to `engineering/failure-analysis/initial-hazard-register.md`. A blank or TBD mapping is a gap to resolve, not proof of no risk.
 

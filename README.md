@@ -45,7 +45,9 @@ The project may eventually cover smart-home control, local computing and AI, ene
 - [Family and caregiver operations handbook](operations/family-and-caregiver-handbook.md).
 - [Engineering tools](tools/README.md), including the [energy resilience simulator](tools/energy_resilience_simulator.py), [care/maintenance coverage simulator](tools/care_coverage_simulator.py), and synthetic sample data.
 - [Energy resilience simulator method](engineering/energy/energy-resilience-simulator-method.md).
-- [Continuity capacity and cost model](engineering/continuity/continuity-capacity-and-cost-model.md), [six-month absence scenarios](operations/absence-coverage-scenarios.md), and [asset lifecycle/spares template](engineering/maintenance/asset-lifecycle-and-spares-template.md).
+- [Continuity capacity and cost model](engineering/continuity/continuity-capacity-and-cost-model.md), [time-window care validator](tools/care_schedule_validator.py), [time-window validation method](engineering/continuity/time-window-care-coverage-validation.md), [continuity readiness gate](engineering/continuity/continuity-readiness-gate.md), and [six-month absence scenarios](operations/absence-coverage-scenarios.md).
+- [Energy data quality checker](tools/energy_data_quality.py) and [real-site measurement protocol](engineering/energy/real-site-data-capture-and-quality.md).
+- [Lifecycle cost simulator](tools/lifecycle_cost_simulator.py), [cost model method](engineering/maintenance/lifecycle-cost-model-method.md), [operating-cost budget template](engineering/maintenance/operating-cost-budget-template.md), and [asset lifecycle/spares template](engineering/maintenance/asset-lifecycle-and-spares-template.md).
 - [Water balance model](tools/water-model-README.md) and [sample data](tools/data/water-sample.csv).
 - [House/greenhouse climate model](tools/climate-model-README.md) and [sample data](tools/data/climate-sample.csv).
 - [Integrated digital architecture](engineering/architecture/integrated-digital-architecture.md).
