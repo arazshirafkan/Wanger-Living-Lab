@@ -1,0 +1,56 @@
+# Verification and Validation Plan (VVP)
+Status: PROPOSED · Applies to SRS-001 v0.1.0
+
+## 1. Purpose
+Define how the project will demonstrate that requirements are correctly implemented (verification) and that the resulting home meets resident and caregiver needs (validation).
+
+## 2. Evidence hierarchy
+1. Applicable law, regulator guidance and recognized standards.
+2. Qualified professional design review, inspection and certification.
+3. Reproducible engineering analysis and validated models.
+4. Controlled bench and integration tests.
+5. Demonstrations and caregiver usability exercises.
+6. Supplier claims and informal observations (supporting evidence only).
+
+## 3. Methods
+INSPECTION: visual or configuration inspection against a checklist.
+ANALYSIS: calculations, models, FMEA, load/water balances and sensitivity analysis.
+DEMONSTRATION: show an operation in a defined scenario.
+TEST: controlled procedure with recorded input, expected result and actual result.
+REVIEW: structured document or design review.
+PROFESSIONAL APPROVAL: sign-off by qualified and appropriately licensed professional where required.
+
+## 4. Test levels
+- T0 — document and requirements review.
+- T1 — software/unit tests using simulated devices.
+- T2 — isolated bench tests with no animals or live household safety dependency.
+- T3 — subsystem integration tests in a controlled environment.
+- T4 — site commissioning and professional inspections.
+- T5 — operational drills with residents and trained caregivers.
+
+## 5. Mandatory failure scenarios to test
+Internet outage; local server outage; network switch outage; controller restart; sensor stuck/high/low/disconnected; actuator jam; mains outage; battery low/fault; alert delivery failure; backup restore; unauthorized access attempt; leak/overflow detection; loss of pump/aeration in an empty test rig; feeder jam using test material; climate-control failure using simulation or empty greenhouse.
+
+Tests involving living animals, potable water, mains electricity, fire systems or structural systems require specialist design and safeguards. Never deliberately expose residents, animals or property to hazardous failure merely to prove a requirement.
+
+## 6. Test record template
+Test ID; linked requirement IDs; hazard IDs; objective; preconditions; equipment/software versions; test environment; procedure; expected result; actual result; logs/photos where safe; pass/fail/blocked; defects; tester; reviewer; date; retest reference.
+
+## 7. Acceptance rules
+- A requirement is VERIFIED only when its approved acceptance criteria are met and evidence is reviewed.
+- A simulation does not verify physical safety or legal compliance.
+- C0/C1 requirements require independent review; professional approval is mandatory where law or technical competence requires it.
+- Failed, blocked or unexecuted tests remain visible; do not relabel them as passed.
+- A change to hardware, firmware, configuration or environment may require regression testing.
+
+## 8. Validation with people
+Test interfaces and handover materials with people who did not design the system. Include a non-technical caregiver. Measure task completion, errors, time, confidence and escalation correctness. Do not use children as safety-test subjects. Family experience validation must respect consent, privacy and optional participation.
+
+## 9. Release gates
+Gate A: requirements baseline reviewed.
+Gate B: hazards and architecture reviewed.
+Gate C: subsystem test evidence complete.
+Gate D: integrated failure tests and backup recovery passed.
+Gate E: professional inspections and commissioning complete.
+Gate F: caregivers trained and operations pack accepted.
+No physical deployment or animal stocking is authorized by this plan.

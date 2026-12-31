@@ -32,16 +32,17 @@ The project may eventually cover smart-home control, local computing and AI, ene
 
 ## Documentation map
 
-- [`VISION.md`](VISION.md): long-term vision and boundaries.
-- [`PROJECT_CHARTER.md`](PROJECT_CHARTER.md): purpose, scope, governance and status.
-- [`ROADMAP.md`](ROADMAP.md): staged path from research to site-specific design.
-- [`CHANGELOG.md`](CHANGELOG.md): meaningful project changes.
-- [`decisions/`](decisions/): Architecture Decision Records (ADRs).
-- [`docs/`](docs/): domain requirements and system concepts.
-- [`engineering/`](engineering/): requirements, interfaces, hazards and verification.
-- [`operations/`](operations/): human operations, continuity and maintenance.
-- [`research/`](research/): evidence, standards and feasibility work.
-- [`simulations/`](simulations/): future models and experiments.
+- [Vision](VISION.md), [Project Charter](PROJECT_CHARTER.md), [Roadmap](ROADMAP.md), [Changelog](CHANGELOG.md).
+- [Architecture Decision Records](decisions/).
+- [System concepts and domain documents](docs/).
+- [System Requirements Specification (SRS-001)](engineering/requirements/SRS-001-system-requirements-specification.md).
+- [Requirements Traceability Matrix (RTM)](engineering/requirements/requirements-traceability-matrix.md).
+- [Verification and Validation Plan](engineering/verification/verification-and-validation-plan.md).
+- [Open Decisions and Assumptions](engineering/requirements/open-decisions-and-assumptions.md).
+- [Hazard register](engineering/failure-analysis/initial-hazard-register.md).
+- [Operations and continuity](operations/).
+- [Research register](research/).
+- [Simulation workspace](simulations/).
 
 ## Document maturity labels
 
@@ -69,13 +70,13 @@ Life-safety systems, electrical installations, potable-water systems, structural
 5. Keep private family, medical, location, access and security information out of this public repository.
 6. No paid service, hardware purchase, server deployment or DNS change without explicit written owner approval.
 7. Prefer small, reviewable commits and clear change notes.
+8. Update the SRS and RTM together whenever requirements change.
 
 ## Current next step
 
-Establish measurable requirements for owner absence, caregiver operation, essential loads, safe shutdown, recovery, maintenance and household privacy before selecting products or designing a specific property.
+Review the proposed SRS with the co-owner, resolve high-impact assumptions, then define measurable acceptance criteria and initial failure-analysis scenarios. Do not select hardware or begin construction before the requirements and safety gates are satisfied.
 
 ---
-
 **Repository:** `arazshirafkan/Wanger-Living-Lab`  
 **Status:** Foundation / research / documentation  
 **Language:** English-first technical source; Persian companion documentation may be added as the project matures.

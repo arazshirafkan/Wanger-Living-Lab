@@ -1,0 +1,85 @@
+# Requirements Traceability Matrix (RTM)
+Status: DRAFT · Baseline: SRS-001 v0.1.0
+
+This matrix links each requirement to a design domain, hazard themes and intended verification evidence. Hazard IDs refer to `engineering/failure-analysis/initial-hazard-register.md`. A blank or TBD mapping is a gap to resolve, not proof of no risk.
+
+| Requirement ID | Design domain | Hazard linkage | Verification | Evidence artifact |
+|---|---|---|---|---|
+| WLL-CONT-001 | Continuity | H-008 | D | Caregiver scenario report |
+| WLL-CONT-002 | Continuity | H-008 | R/D | Absence scenario pack |
+| WLL-CONT-003 | Family/Continuity | H-008 | R | Private guardianship plan review |
+| WLL-CONT-004 | Operations | H-002,H-003,H-005,H-006,H-009 | R/D | Procedure set and drill records |
+| WLL-CONT-005 | Continuity | H-008 | R/D | Role coverage and training log |
+| WLL-CONT-006 | Security/Operations | H-007 | T | Caregiver permission test |
+| WLL-CONT-007 | Smart Home | H-006,H-010 | D | Status summary test |
+| WLL-CONT-008 | Operations | H-006 | I | Offline/printed pack inspection |
+| WLL-CONT-009 | Operations | H-001,H-002,H-003,H-005 | D | Caregiver usability report |
+| WLL-RES-001 | All critical domains | H-001 to H-010 | A/T | Hazard analysis and failure test records |
+| WLL-RES-002 | Architecture | H-006,H-010 | A/T | Dependency and outage test |
+| WLL-RES-003 | Hardware/Operations | H-001,H-002,H-003,H-005 | I/D | Manual override inspection |
+| WLL-RES-004 | Architecture | H-001 to H-010 | A | FMEA and dependency graph |
+| WLL-RES-005 | Operations | H-002,H-003,H-005,H-006 | D | Recovery drill |
+| WLL-RES-006 | Energy | H-001,H-002,H-005 | T | Load-shed test |
+| WLL-RES-007 | Alerts/Continuity | H-002,H-003,H-005,H-009 | T | Alarm escalation test |
+| WLL-RES-008 | Energy | H-001,H-002,H-005 | A/T | Backup sizing and autonomy test |
+| WLL-HOM-001 | Smart Home | H-006 | T | Internet-isolation test |
+| WLL-HOM-002 | Smart Home | H-001,H-006 | T | Controller shutdown test |
+| WLL-HOM-003 | Smart Home | H-006 | I/D | Manual control demonstration |
+| WLL-HOM-004 | UX | H-006,H-010 | D | Usability report |
+| WLL-HOM-005 | Security | H-007 | T | Audit-log test |
+| WLL-HOM-006 | Procurement/Architecture | H-006,H-007 | R | Platform evaluation |
+| WLL-ENE-001 | Energy | H-001,H-002,H-005 | A | Approved load inventory |
+| WLL-ENE-002 | Energy | H-001,H-002 | R | Load-tier schedule |
+| WLL-ENE-003 | Electrical | H-001 | P | Licensed design/inspection certificate |
+| WLL-ENE-004 | Energy | H-001,H-002,H-005 | A/T | Outage and fault commissioning records |
+| WLL-ENE-005 | Energy/Data | H-007 | D/R | Metering and privacy review |
+| WLL-ENE-006 | Energy | H-001,H-002 | A | Reproducible energy model |
+| WLL-WAT-001 | Plumbing | H-004 | P/I | Plumbing design and inspection |
+| WLL-WAT-002 | Water | H-004 | I | Label and separation inspection |
+| WLL-WAT-003 | Water | H-003 | T | Leak/overflow test |
+| WLL-WAT-004 | Water | H-003,H-007 | D | Metering demonstration |
+| WLL-WAT-005 | Water | H-004 | P/R | Treatment validation and lab records |
+| WLL-CLM-001 | HVAC | H-005 | P/T | Professional design and commissioning |
+| WLL-CLM-002 | HVAC/Controls | H-005,H-006 | T | Sensor/actuator fault test |
+| WLL-CLM-003 | Building Design | H-005 | A | Passive-design analysis |
+| WLL-GRN-001 | Greenhouse | H-005,H-006 | A/T | Climate failure test |
+| WLL-GRN-002 | Horticulture | TBD | R | Crop/season plan |
+| WLL-GRN-003 | Habitat/Greenhouse | H-005,H-008 | P/R | Species welfare review |
+| WLL-AQU-001 | Aquaponics | H-002,H-008 | P/R | Pre-stocking readiness sign-off |
+| WLL-AQU-002 | Aquaponics/Energy | H-002,H-001 | T | Non-harmful failure drill |
+| WLL-AQU-003 | Aquaponics | H-002 | T/R | Calibration and manual test log |
+| WLL-AQU-004 | Aquaponics/Water | H-004 | P/I | Separation inspection |
+| WLL-ANI-001 | Animal Care | H-008,H-009 | P/R | Species welfare dossier |
+| WLL-ANI-002 | Animal Care/Operations | H-008,H-009 | D/R | Caregiver routine drill |
+| WLL-ANI-003 | Animal Care/Controls | H-009 | T | Feeder/waterer fault test |
+| WLL-ANI-004 | Animal Care/Continuity | H-008 | R | Private care coverage plan |
+| WLL-SEC-001 | Security | H-007 | T | External exposure scan |
+| WLL-SEC-002 | Identity/Access | H-007 | T | Role and credential test |
+| WLL-SEC-003 | Remote Access | H-007 | I/R | Configuration and approval record |
+| WLL-SEC-004 | Backup/Data | H-006,H-007 | T | Restore drill |
+| WLL-PRV-001 | Data Governance | H-007 | R | Data inventory |
+| WLL-PRV-002 | Privacy/Network | H-007 | T/R | Traffic inspection |
+| WLL-PRV-003 | UX/Privacy | H-007 | R/D | Resident privacy review |
+| WLL-PRV-004 | Repository Governance | H-007 | I | Publication checklist |
+| WLL-AI-001 | Local AI | H-006,H-010 | T | AI service-stop test |
+| WLL-AI-002 | AI Governance | H-010 | R/A | Architecture policy review |
+| WLL-AI-003 | AI UX/Controls | H-010 | T | Confirmation workflow test |
+| WLL-AI-004 | Local AI/Privacy | H-007 | T | Network egress test |
+| WLL-FAM-001 | Family Experience | TBD | R | Family principles review |
+| WLL-FAM-002 | Family Experience | TBD | R | Stakeholder design review |
+| WLL-FAM-003 | Family Experience | TBD | R | Space/routine design review |
+| WLL-ACC-001 | Accessibility | H-005 | P/R | Accessibility review |
+| WLL-FAM-004 | Education | TBD | R/D | Optional learning prototype review |
+| WLL-MNT-001 | Maintenance | H-001,H-002,H-003,H-005,H-009 | I/R | Asset register audit |
+| WLL-MNT-002 | Maintenance | H-002,H-009 | R | Spares and service readiness |
+| WLL-MNT-003 | Economics | TBD | A | Lifecycle cost model |
+| WLL-MNT-004 | Procurement | H-006,H-007 | R | Repairability/options appraisal |
+| WLL-MNT-005 | Operations | H-001 to H-009 | D | Periodic drill record |
+
+## Verification status
+All requirements: NOT VERIFIED (no physical system exists).
+Design evidence: initial documentation only.
+Open traceability gaps: formal hazard IDs for family/privacy/economic requirements; detailed interface requirements; site-specific codes; quantified acceptance criteria; test procedure IDs; evidence repository conventions.
+
+## Change rule
+When a requirement changes, update this matrix in the same change set. When a new hazard is added, assess all linked requirements. When a test fails, open a defect and keep the requirement unverified until retest passes.
