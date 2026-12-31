@@ -76,6 +76,22 @@ This matrix links each requirement to a design domain, hazard themes and intende
 | WLL-MNT-004 | Procurement | H-006,H-007 | R | Repairability/options appraisal |
 | WLL-MNT-005 | Operations | H-001 to H-009 | D | Periodic drill record |
 
+| WLL-NFR-001 | All critical domains | H-001 to H-009 | A/R | Approved availability and recovery target schedule |
+| WLL-NFR-002 | Alerts/Continuity | H-002,H-003,H-005,H-009 | T | Alarm timing and escalation test records |
+| WLL-NFR-003 | Smart Home | H-006 | T | Cloud-disconnection test |
+| WLL-NFR-004 | UX/Operations | H-008,H-010 | D | Caregiver usability report |
+| WLL-NFR-005 | Documentation/Operations | H-006,H-008 | D/R | Independent maintainer handover exercise |
+| WLL-NFR-006 | Data Governance | H-007 | R/T | Retention and deletion audit |
+| WLL-NFR-007 | Architecture/Procurement | H-006,H-007 | R | Interface and portability review |
+| WLL-NFR-008 | Safety Assurance | H-001,H-002,H-004,H-005 | R/P | Independent evidence and professional review |
+| WLL-NFR-009 | Economics/Resource Systems | TBD | A/R | Lifecycle cost and resource model |
+| WLL-NFR-010 | UX/Accessibility | H-005 | T | Accessibility and non-color status test |
+| INT-001 | Utility Interfaces | H-001,H-005 | P/R | Utility interface compliance review |
+| INT-002 | Plumbing | H-004 | P/I | Backflow and cross-connection inspection |
+| INT-003 | Remote Alerts/Privacy | H-007 | T/R | Approved data-flow and egress test |
+| INT-004 | Identity/Service Access | H-007 | T | Time-bounded access and revocation test |
+| INT-005 | Architecture Governance | H-006,H-007 | R | C0/C1 cloud dependency review |
+
 ## Verification status
 All requirements: NOT VERIFIED (no physical system exists).
 Design evidence: initial documentation only.
