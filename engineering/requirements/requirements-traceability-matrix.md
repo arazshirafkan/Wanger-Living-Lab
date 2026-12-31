@@ -152,3 +152,14 @@ No requirement becomes VERIFIED through the addition of a planned test case. Ver
 | WLL-NFR-009 | Energy/care model outputs and lifecycle template | Illustrative cost/energy screening; measured data and actual quotes pending |
 
 All linked requirements remain NOT VERIFIED. Passing software tests verify code paths only, not physical systems, human availability, legal arrangements or safety.
+
+
+## SRS-001 v0.4.0 supplementary traceability
+
+| Requirement ID | Design domain | Verification | Evidence artifact | Status / limitation |
+|---|---|---|---|---|
+| WLL-CONT-015 | Human continuity | A/T/R | tools/care_schedule_validator.py; time-window care coverage validation; private accepted roster | Software checks synthetic time windows only; real people, legal eligibility, safeguarding, rest and availability are unverified |
+| WLL-ENE-011 | Energy data governance | T/R | tools/energy_data_quality.py; real-site data capture and quality protocol | Synthetic fixture passes schema checks; no measured site data or meter calibration evidence |
+| WLL-MNT-006 | Lifecycle economics | A/R | tools/lifecycle_cost_simulator.py; lifecycle cost method; operating cost budget template | Synthetic sample only; real quotations, tariffs, replacement data and owner-approved budget are absent |
+
+All three requirements remain NOT VERIFIED. Passing CI verifies software behavior, not real-world source quality, care availability, legal status, affordability or safety.
