@@ -24,7 +24,7 @@ jobs:
         run: python -m compileall -q tools
       - name: Run energy model self-test
         run: python tools/energy_simulator.py --self-test
-      - name: Run water model self-test
+      - name: Run energy resilience model self-test\n        run: python tools/energy_resilience_simulator.py --self-test\n      - name: Run care coverage model self-test\n        run: python tools/care_coverage_simulator.py --self-test\n      - name: Run water model self-test
         run: python tools/water_balance_simulator.py --self-test
       - name: Run climate model self-test
         run: python tools/climate_simulator.py --self-test
@@ -34,3 +34,4 @@ jobs:
         run: python tools/climate_simulator.py tools/data/climate-sample.csv --zone house --output /tmp/climate-house.json
       - name: Run climate greenhouse sample end-to-end
         run: python tools/climate_simulator.py tools/data/climate-sample.csv --zone greenhouse --output /tmp/climate-greenhouse.json
+\n      - name: Run energy resilience sample with sensitivity\n        run: python tools/energy_resilience_simulator.py tools/data/energy-resilience-sample.csv --battery-kwh 12 --interval-hours 1 --sensitivity --output /tmp/energy-resilience.json\n      - name: Run care coverage sample\n        run: python tools/care_coverage_simulator.py tools/data/care-coverage-sample.csv --output /tmp/care-coverage.json\n

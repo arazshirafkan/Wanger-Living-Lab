@@ -43,7 +43,9 @@ The project may eventually cover smart-home control, local computing and AI, ene
 - [Combined outage and continuity response matrix](engineering/failure-analysis/combined-outage-response-matrix.md).
 - [Failure drill plan](engineering/failure-analysis/failure-drill-plan.md) and [initial FMEA](engineering/failure-analysis/FMEA-001-initial-failure-mode-and-effects-analysis.md).
 - [Family and caregiver operations handbook](operations/family-and-caregiver-handbook.md).
-- [Energy simulation tool and sample data](tools/README.md).
+- [Engineering tools](tools/README.md), including the [energy resilience simulator](tools/energy_resilience_simulator.py), [care/maintenance coverage simulator](tools/care_coverage_simulator.py), and synthetic sample data.
+- [Energy resilience simulator method](engineering/energy/energy-resilience-simulator-method.md).
+- [Continuity capacity and cost model](engineering/continuity/continuity-capacity-and-cost-model.md), [six-month absence scenarios](operations/absence-coverage-scenarios.md), and [asset lifecycle/spares template](engineering/maintenance/asset-lifecycle-and-spares-template.md).
 - [Water balance model](tools/water-model-README.md) and [sample data](tools/data/water-sample.csv).
 - [House/greenhouse climate model](tools/climate-model-README.md) and [sample data](tools/data/climate-sample.csv).
 - [Integrated digital architecture](engineering/architecture/integrated-digital-architecture.md).
@@ -85,7 +87,7 @@ Life-safety systems, electrical installations, potable-water systems, structural
 
 ## Current next step
 
-Review the SRS, FMEA, water/climate models, integrated digital architecture, common-cause dependency analysis, continuity scenarios and caregiver handbook with the co-owner and qualified professionals. Run all model self-tests, then replace synthetic inputs with sourced or measured local data. Do not select hardware or begin construction before the requirements and safety gates are satisfied.
+Review the SRS, FMEA, water/climate/energy resilience models, care coverage assumptions, integrated digital architecture, common-cause dependency analysis, continuity scenarios and caregiver handbook with the co-owner and qualified professionals. Replace synthetic inputs with sourced or measured local data. Confirm role capacity privately, obtain jurisdiction-specific guardianship advice, and close model limitations before using outputs for decisions. Do not select hardware or begin construction before the requirements and safety gates are satisfied.
 
 ---
 **Repository:** `arazshirafkan/Wanger-Living-Lab`  

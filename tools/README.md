@@ -2,8 +2,26 @@
 
 All tools are preliminary screening aids. None is a construction design, safety certification, regulatory approval or equipment-sizing authorization.
 
-- [Energy model](README.md): chronological load/PV/battery screening.
-- [Water balance model](water-model-README.md): rain capture, non-potable demand and storage balance.
-- [Climate model](climate-model-README.md): separate house/greenhouse single-zone temperature and moisture screening.
+- [Original energy model](energy_simulator.py): chronological load/PV/battery screening.
+- [Energy resilience model](energy_resilience_simulator.py): critical-load autonomy, flexible load shedding and sensitivity analysis.
+- [Care and maintenance coverage model](care_coverage_simulator.py): weekly role-based workload and parent-absence scenarios.
+- [Water balance model](water_balance_simulator.py): rain capture, non-potable demand and storage balance.
+- [Climate model](climate_simulator.py): separate house/greenhouse single-zone temperature and moisture screening.
 
-All tools use Python 3.10+ standard library only. Run each `--self-test` before using it. Sample data is synthetic and must not be presented as site evidence. Replace it with measured or authoritative local data and document every assumption.
+## Run
+All tools use Python 3.10+ standard library only. Run each self-test before using it:
+```bash
+python tools/energy_simulator.py --self-test
+python tools/energy_resilience_simulator.py --self-test
+python tools/care_coverage_simulator.py --self-test
+python tools/water_balance_simulator.py --self-test
+python tools/climate_simulator.py --self-test
+```
+
+Synthetic end-to-end examples:
+```bash
+python tools/energy_resilience_simulator.py tools/data/energy-resilience-sample.csv --battery-kwh 12 --interval-hours 1 --sensitivity --output /tmp/energy-resilience.json
+python tools/care_coverage_simulator.py tools/data/care-coverage-sample.csv --output /tmp/care-coverage.json
+```
+
+Sample data is synthetic and must not be presented as site evidence. Replace it with measured or authoritative local data and document every assumption. The care model uses abstract roles only; it is not a legal guardian roster, 24/7 schedule or confirmed provider capacity. See the [energy method](../engineering/energy/energy-resilience-simulator-method.md) and [continuity capacity model](../engineering/continuity/continuity-capacity-and-cost-model.md).

@@ -1,0 +1,8 @@
+timestamp,total_load_kwh,critical_load_kwh,pv_kwh,grid_available,scenario
+winter-01,2.4,1.1,0.2,0,winter-demo
+winter-02,2.1,1.1,0.0,0,winter-demo
+winter-03,1.8,1.0,0.1,0,winter-demo
+winter-04,1.6,0.9,0.0,1,winter-demo
+summer-01,2.0,1.0,1.5,0,summer-demo
+summer-02,1.8,0.9,2.2,0,summer-demo
+summer-03,1.7,0.9,1.8,1,summer-demo

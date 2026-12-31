@@ -14,6 +14,9 @@ Exit: reviewed requirements baseline, site-independent risk review, and approved
 Validate the energy, water and climate screening models against utility/meter records, local rainfall, surveyed catchment geometry, indoor/outdoor sensor records and sourced weather data. Run separate house and greenhouse climate scenarios with zone-specific parameters. Perform sensitivity runs for drought, high demand, rainfall extremes, tank capacity, heatwaves, cold spells, ventilation loss, humidity and condensation. Complete the integrated digital architecture threat and failure review. The initial combined-outage response matrix and 13 additional controlled drill cases are documented; execution and site-specific thresholds remain open. Model aquaponics only after species, scale and husbandry expertise are identified.
 Exit: documented models, assumptions, sensitivity analysis and validation plan.
 
+### Stage 2 additions — resilience and operating capacity screening
+Added `tools/energy_resilience_simulator.py` with critical-load priority, flexible-load shedding, outage intervals, battery SOC reserve, PV charging and a 12-case battery/PV parameter sweep. Added `tools/care_coverage_simulator.py` for parent A / parent B / both-parents-absent scenarios, guardian-required task protection, external service capacity and a 26-week cost proxy. Added privacy-safe role templates, an asset/spares register and six-month absence tabletop scenarios. All sample inputs are synthetic; local data, real caregiver availability, shared-person capacity constraints, legal guardianship, professional review and site validation remain open. The care model currently does not solve concurrent scheduling, fatigue, overnight coverage or aggregate capacity across tasks.
+
 ## Stage 3 — Bench-scale experiments
 Build small, isolated, non-life-critical prototypes. Test local automation and manual override. Conduct power, network, sensor and controller failure drills. Complete safety review before each experiment.
 Exit: repeatable tests and operating procedures.
@@ -32,6 +35,13 @@ Exit: commissioning evidence and operational readiness review.
 
 ## Stage 7 — Operations and continuous improvement
 Preventive maintenance, drills, incident reviews and annual cost review. Change control and lifecycle replacement planning. Retire unsafe or uneconomic systems.
+
+## Next evidence gates
+- Replace synthetic energy data with measured load and sourced PV/grid interruption data; independently reconcile energy balance.
+- Confirm role capacity and availability privately; add shared-person capacity, concurrency, overnight, leave and respite constraints before relying on coverage totals.
+- Obtain jurisdiction-specific legal advice for guardianship and care arrangements; confirm animal-care coverage with competent providers.
+- Build asset-level lifecycle cost and spares records only after actual equipment is selected.
+- Validate costs with real quotes and include contingency, replacement and owner labor.
 
 ## Gate rule
 No stage advances solely because a calendar date has arrived. Safety, evidence, budget and owner approval are mandatory gates.
