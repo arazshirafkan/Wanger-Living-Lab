@@ -1,4 +1,13 @@
 # Changelog
+
+## 2026-12-31 — FMEA, continuity and energy architecture
+- Added FMEA-001 with 24 preliminary failure modes, S/O/D scoring, RPN caveats and risk-acceptance rules.
+- Added continuity architecture covering founder absence, one-adult unavailability and simultaneous unavailability of both usual adults, with explicit human-care boundaries.
+- Added energy resilience architecture, load inventory template and sizing workbook method.
+- Added controlled failure-drill plan and expanded hazard register to 24 linked hazard IDs.
+- Updated SRS to v0.2.0 and added continuity, risk engineering and energy requirements; updated RTM.
+- No hardware selected, no equipment sized, no purchase or installation authorized; all risk ratings remain preliminary.
+
 Dates use YYYY-MM-DD.
 
 ## 2026-12-31 — Requirements engineering baseline

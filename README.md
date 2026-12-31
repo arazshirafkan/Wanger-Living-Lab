@@ -39,7 +39,10 @@ The project may eventually cover smart-home control, local computing and AI, ene
 - [Requirements Traceability Matrix (RTM)](engineering/requirements/requirements-traceability-matrix.md).
 - [Verification and Validation Plan](engineering/verification/verification-and-validation-plan.md).
 - [Open Decisions and Assumptions](engineering/requirements/open-decisions-and-assumptions.md).
-- [Hazard register](engineering/failure-analysis/initial-hazard-register.md).
+- [Hazard register](engineering/failure-analysis/initial-hazard-register.md) and [FMEA-001](engineering/failure-analysis/FMEA-001-initial-failure-mode-and-effects-analysis.md).
+- [Failure drill plan](engineering/failure-analysis/failure-drill-plan.md).
+- [Continuity architecture and absence scenarios](docs/02-continuity-system/continuity-architecture-and-scenarios.md).
+- [Energy resilience architecture](docs/05-energy/energy-resilience-architecture.md), [load inventory template](engineering/energy/load-inventory-template.md) and [energy sizing method](engineering/energy/energy-sizing-workbook-method.md).
 - [Operations and continuity](operations/).
 - [Research register](research/).
 - [Simulation workspace](simulations/).
@@ -74,7 +77,7 @@ Life-safety systems, electrical installations, potable-water systems, structural
 
 ## Current next step
 
-Review the proposed SRS with the co-owner, resolve high-impact assumptions, then define measurable acceptance criteria and initial failure-analysis scenarios. Do not select hardware or begin construction before the requirements and safety gates are satisfied.
+Review the SRS, FMEA, continuity scenarios and energy assumptions with the co-owner and qualified professionals. Populate the load inventory only after a real site and equipment list exist. Do not select hardware or begin construction before the requirements and safety gates are satisfied.
 
 ---
 **Repository:** `arazshirafkan/Wanger-Living-Lab`  

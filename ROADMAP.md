@@ -2,8 +2,8 @@
 Status: PROPOSED. Stages advance only when evidence and approvals are ready.
 
 ## Stage 0 — Foundation (current)
-Establish charter, principles, terminology and document governance. Create system context, stakeholder map, initial hazard register and owner-absence scenarios.
-Exit: owner review of charter, principles and priority scenarios.
+Establish charter, principles, terminology and document governance. Create system context, stakeholder map, initial hazard register, FMEA, continuity architecture and energy-resilience methodology.
+Exit: owner/co-owner review of charter, FMEA priorities, absence scenarios and unresolved assumptions.
 
 ## Stage 1 — Requirements and feasibility
 Write measurable functional and non-functional requirements. Define criticality tiers, safe states, recovery targets and privacy boundaries. Research applicable standards and local regulatory questions once jurisdiction is known. Estimate lifecycle cost and maintenance effort.

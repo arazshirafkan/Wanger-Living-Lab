@@ -1,5 +1,5 @@
 # Requirements Traceability Matrix (RTM)
-Status: DRAFT · Baseline: SRS-001 v0.1.0
+Status: DRAFT · Baseline: SRS-001 v0.2.0
 
 This matrix links each requirement to a design domain, hazard themes and intended verification evidence. Hazard IDs refer to `engineering/failure-analysis/initial-hazard-register.md`. A blank or TBD mapping is a gap to resolve, not proof of no risk.
 
@@ -91,6 +91,20 @@ This matrix links each requirement to a design domain, hazard themes and intende
 | INT-003 | Remote Alerts/Privacy | H-007 | T/R | Approved data-flow and egress test |
 | INT-004 | Identity/Service Access | H-007 | T | Time-bounded access and revocation test |
 | INT-005 | Architecture Governance | H-006,H-007 | R | C0/C1 cloud dependency review |
+
+| WLL-CONT-010 | Continuity | H-008,H-022 | R/D | Founder and adult-absence tabletop exercise |
+| WLL-CONT-011 | Child-care continuity | H-008 | R | Private legal/care handover review |
+| WLL-CONT-012 | Caregiver operations | H-008,H-022 | R/D | Coverage roster and accepted-handover drill |
+| WLL-CONT-013 | All C0/C1 services | H-001 to H-024 | A/D | Minimum-service and interruption schedule |
+| WLL-CONT-014 | Continuity dependencies | H-008,H-016,H-022,H-024 | A | Dependency and single-point-of-failure review |
+| WLL-RES-009 | Safety engineering | H-001 to H-024 | R | FMEA review and action register |
+| WLL-RES-010 | Verification | H-001 to H-024 | R | Approved safe test plans |
+| WLL-RES-011 | Risk governance | H-001 to H-024 | R | Severity override and risk acceptance record |
+| WLL-RES-012 | Resilience architecture | H-001 to H-024 | A | Common-cause dependency analysis |
+| WLL-ENE-007 | Energy | H-011,H-014,H-015 | A/R | Measured load inventory |
+| WLL-ENE-008 | Energy | H-012,H-013,H-015 | A | Seasonal battery/PV model |
+| WLL-ENE-009 | Electrical | H-001,H-011,H-012,H-013 | P | Licensed design and commissioning evidence |
+| WLL-ENE-010 | Energy controls | H-005,H-011,H-014,H-015 | T | Load-shed and recovery test report |
 
 ## Verification status
 All requirements: NOT VERIFIED (no physical system exists).

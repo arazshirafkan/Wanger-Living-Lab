@@ -1,5 +1,5 @@
 # SRS-001 — System Requirements Specification
-Status: DRAFT · Version: 0.1.0 · Baseline date: 2026-12-31
+Status: DRAFT · Version: 0.2.0 · Baseline date: 2026-12-31 · updated with FMEA/continuity/energy work
 Owner approval: PENDING
 Applies to: Wanger Living Lab, future site-specific family property
 
@@ -53,6 +53,12 @@ Priority: MUST, SHOULD, COULD. Safety and legal obligations supersede convenienc
 - WLL-CONT-008 [MUST, C1]: Operating instructions shall be available locally without internet and in a printed emergency pack. Verify by offline inspection.
 - WLL-CONT-009 [MUST, C1]: Critical procedures shall be understandable by a trained non-specialist and shall clearly identify tasks that must be escalated to a licensed professional. Verify by usability test.
 
+- WLL-CONT-010 [MUST, C0]: The continuity plan shall define separate response paths for founder-only absence, absence of either usual adult, and simultaneous unavailability of all usual adults. Verify by tabletop exercise.
+- WLL-CONT-011 [MUST, C0]: Every child-care continuity scenario shall identify a legally appropriate responsible adult, a backup adult, a handover method and an escalation path; private identities shall remain outside this public repository. Verify by private plan review.
+- WLL-CONT-012 [MUST, C1]: Caregiver coverage shall include routine, overnight, weekend, holiday, illness and transport contingencies as applicable; an unconfirmed notification shall never count as accepted care. Verify by roster audit and drill.
+- WLL-CONT-013 [MUST, C1]: Each C0/C1 service shall have a defined minimum viable operating mode, maximum tolerable interruption and human fallback. Verify by continuity analysis and drill.
+- WLL-CONT-014 [MUST, C1]: Household continuity shall not depend on a single caregiver, a single phone, a single cloud identity or one undocumented procedure. Verify by dependency review.
+
 ### 8.2 Resilience and degraded operation
 - WLL-RES-001 [MUST, C0]: Every C0/C1 function shall define a safe state for loss of mains power, controller, network, sensor input and external service as applicable. Verify by hazard analysis and failure tests.
 - WLL-RES-002 [MUST, C1]: No general-purpose central server, internet connection, cloud account or AI model shall be the sole control path for a C0 function. Verify by architecture inspection and failure test.
@@ -62,6 +68,11 @@ Priority: MUST, SHOULD, COULD. Safety and legal obligations supersede convenienc
 - WLL-RES-006 [SHOULD, C2]: Nonessential features should degrade before essential services when energy or compute resources are constrained. Verify by load-shed test.
 - WLL-RES-007 [MUST, C1]: Critical alarms shall have a defined recipient, response expectation, acknowledgement and escalation path; an unacknowledged remote notification shall not be treated as resolved. Verify by alarm test.
 - WLL-RES-008 [MUST, C1]: Backup power autonomy targets shall be derived from load analysis, hazard consequence, local outage history and realistic human response times. Verify by engineering analysis and commissioning test.
+
+- WLL-RES-009 [MUST, C1]: The project shall maintain an FMEA with severity, occurrence, detectability, existing controls, recommended actions, owner and residual risk for each significant failure mode. Verify by review.
+- WLL-RES-010 [MUST, C1]: C0/C1 failure tests shall use a safe isolated test environment or approved professional commissioning method; tests shall not deliberately expose residents, animals or property to hazardous failure. Verify by test-plan review.
+- WLL-RES-011 [MUST, C1]: Risk acceptance shall not rely on RPN alone; any credible severe-harm scenario requires explicit safety review regardless of numerical score. Verify by risk review.
+- WLL-RES-012 [MUST, C1]: Critical functions shall be analyzed for common-cause failures and shared dependencies, including power, network, location, water source, communications and caregiver availability. Verify by dependency analysis.
 
 ### 8.3 Smart-home and control platform
 - WLL-HOM-001 [MUST, C1]: Core local controls shall remain available during loss of internet connectivity. Verify by network isolation test.
@@ -78,6 +89,11 @@ Priority: MUST, SHOULD, COULD. Safety and legal obligations supersede convenienc
 - WLL-ENE-004 [MUST, C1]: The system shall expose a safe and documented response to grid outage, low battery, inverter fault and generator unavailability where a generator is included. Verify by analysis and commissioning test.
 - WLL-ENE-005 [SHOULD, C2]: Energy monitoring should report consumption and generation by useful categories and time period without collecting unnecessary personal behavior data. Verify by data review.
 - WLL-ENE-006 [MUST, C1]: No design shall assume a stated autonomy duration until load profiles, seasonal generation, usable storage, conversion losses and reserve margins are analyzed. Verify by calculation review.
+
+- WLL-ENE-007 [MUST, C1]: Energy sizing shall use a documented load inventory with measured consumption, duty cycle, startup surge, seasonal use and approved criticality tier. Verify by reviewed load schedule.
+- WLL-ENE-008 [MUST, C1]: Battery and PV sizing shall include seasonal scenarios, conversion losses, battery aging, temperature effects, reserve and low-generation periods. Verify by reproducible analysis.
+- WLL-ENE-009 [MUST, C0]: Grid interaction, islanding, transfer switching, battery protection, earthing and electrical installation shall be designed and commissioned by qualified professionals under applicable local rules. Verify by professional approval.
+- WLL-ENE-010 [MUST, C1]: Critical and deferrable loads shall have a documented, tested load-shed sequence and safe recovery behavior. Verify by controlled commissioning test.
 
 ### 8.5 Water and plumbing
 - WLL-WAT-001 [MUST, C0]: Potable water shall be physically protected from cross-connection with rainwater, irrigation, aquaponics and wastewater systems. Verify by professional plumbing review and inspection.
