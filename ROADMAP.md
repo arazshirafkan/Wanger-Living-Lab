@@ -42,6 +42,18 @@ Exit: commissioning evidence and operational readiness review.
 ## Stage 7 — Operations and continuous improvement
 Preventive maintenance, drills, incident reviews and annual cost review. Change control and lifecycle replacement planning. Retire unsafe or uneconomic systems.
 
+
+## Current project holding state — ON HOLD: SITE ACQUISITION
+
+Recorded 2026-12-31. The documentation and software foundation is sufficiently established for a controlled pause. No property has been selected, so no site-specific design or active feature expansion is scheduled. This status does not mean construction-ready, professionally approved or field-validated.
+
+- **Maintenance-only while on hold:** fix defects, preserve CI/reproducibility, correct documentation and record material research with sources. Avoid speculative feature expansion.
+- **Deferred:** site surveys, jurisdictional review, measured energy/water/climate inputs, site-calibrated models, professional coordinated design, real caregiver/guardian confirmation, vendor quotations, approved budget, physical pilots, procurement and construction.
+- **Reactivation:** requires an explicit owner request plus a selected property or defined shortlist, jurisdiction, available survey/utility evidence, an initial approved budget range and agreement on professional/site reviews.
+- **Approval boundary:** reactivation authorizes feasibility work only. Purchases, paid services, external hosting, DNS changes, installation and construction still require separate explicit written approval.
+
+See [PROJECT_HOLD_AND_REACTIVATION.md](PROJECT_HOLD_AND_REACTIVATION.md) for the complete holding decision and reactivation checklist.
+
 ## Next evidence gates
 - Replace synthetic energy data with measured load and sourced PV/grid interruption data; independently reconcile energy balance.
 - Confirm role capacity and availability privately; add shared-person capacity, concurrency, overnight, leave and respite constraints before relying on coverage totals.

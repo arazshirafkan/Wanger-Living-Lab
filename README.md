@@ -8,9 +8,11 @@ Wanger Living Lab explores the design, simulation, documentation and eventual co
 
 ## Project status
 
-**Stage:** Documentation and feasibility foundation. No site has been selected; no construction, hardware procurement, paid infrastructure, DNS changes or external deployment are authorized by this repository.
+**Current status: ON HOLD — SITE ACQUISITION.** The documentation and software foundation is sufficiently established for a controlled pause. Active feature expansion and site-specific design are deferred until a property is selected and the owner explicitly reactivates the project.
 
-All technical choices are provisional until supported by requirements, research, testing and explicit approval.
+This is not construction readiness or real-world safety validation. No site has been selected; no construction, hardware procurement, paid infrastructure, DNS changes or external deployment are authorized.
+
+See [Project Holding State and Reactivation Gate](PROJECT_HOLD_AND_REACTIVATION.md) for the formal scope, deferred work and conditions for resuming.
 
 ## Guiding principles
 
@@ -33,6 +35,7 @@ The project may eventually cover smart-home control, local computing and AI, ene
 ## Documentation map
 
 - [Vision](VISION.md), [Project Charter](PROJECT_CHARTER.md), [Roadmap](ROADMAP.md), [Changelog](CHANGELOG.md).
+- [Project Holding State and Reactivation Gate](PROJECT_HOLD_AND_REACTIVATION.md).
 - [Architecture Decision Records](decisions/).
 - [System concepts and domain documents](docs/).
 - [System Requirements Specification (SRS-001)](engineering/requirements/SRS-001-system-requirements-specification.md).
@@ -43,21 +46,8 @@ The project may eventually cover smart-home control, local computing and AI, ene
 - [Combined outage and continuity response matrix](engineering/failure-analysis/combined-outage-response-matrix.md).
 - [Failure drill plan](engineering/failure-analysis/failure-drill-plan.md) and [initial FMEA](engineering/failure-analysis/FMEA-001-initial-failure-mode-and-effects-analysis.md).
 - [Family and caregiver operations handbook](operations/family-and-caregiver-handbook.md).
-- [Engineering tools](tools/README.md), including the [energy resilience simulator](tools/energy_resilience_simulator.py), [care/maintenance coverage simulator](tools/care_coverage_simulator.py), and synthetic sample data.
-- [Energy resilience simulator method](engineering/energy/energy-resilience-simulator-method.md).
-- [Continuity capacity and cost model](engineering/continuity/continuity-capacity-and-cost-model.md), [time-window care validator](tools/care_schedule_validator.py), [time-window validation method](engineering/continuity/time-window-care-coverage-validation.md), [continuity readiness gate](engineering/continuity/continuity-readiness-gate.md), and [six-month absence scenarios](operations/absence-coverage-scenarios.md).
-- [Energy data quality checker](tools/energy_data_quality.py) and [real-site measurement protocol](engineering/energy/real-site-data-capture-and-quality.md).
-- [Lifecycle cost simulator](tools/lifecycle_cost_simulator.py), [cost model method](engineering/maintenance/lifecycle-cost-model-method.md), [operating-cost budget template](engineering/maintenance/operating-cost-budget-template.md), and [asset lifecycle/spares template](engineering/maintenance/asset-lifecycle-and-spares-template.md).
-- [Water balance model](tools/water-model-README.md) and [sample data](tools/data/water-sample.csv).
-- [House/greenhouse climate model](tools/climate-model-README.md) and [sample data](tools/data/climate-sample.csv).
-- [Integrated digital architecture](engineering/architecture/integrated-digital-architecture.md).
-- [Hazard register](engineering/failure-analysis/initial-hazard-register.md) and [FMEA-001](engineering/failure-analysis/FMEA-001-initial-failure-mode-and-effects-analysis.md).
-- [Failure drill plan](engineering/failure-analysis/failure-drill-plan.md).
-- [Continuity architecture and absence scenarios](docs/02-continuity-system/continuity-architecture-and-scenarios.md).
-- [Energy resilience architecture](docs/05-energy/energy-resilience-architecture.md), [load inventory template](engineering/energy/load-inventory-template.md) and [energy sizing method](engineering/energy/energy-sizing-workbook-method.md).
-- [Operations and continuity](operations/), including the [family and caregiver handbook](operations/family-and-caregiver-handbook.md).
-- [Research register](research/).
-- [Simulation workspace](simulations/) and [energy simulator](tools/README.md).
+- [Engineering tools](tools/README.md), including energy, care, water, climate, data-quality and lifecycle-cost screening tools.
+- [Operations and continuity](operations/), [research register](research/) and [simulation workspace](simulations/).
 
 ## Document maturity labels
 
@@ -89,9 +79,9 @@ Life-safety systems, electrical installations, potable-water systems, structural
 
 ## Current next step
 
-Review the SRS, FMEA, water/climate/energy resilience models, care coverage assumptions, integrated digital architecture, common-cause dependency analysis, continuity scenarios and caregiver handbook with the co-owner and qualified professionals. Replace synthetic inputs with sourced or measured local data. Confirm role capacity privately, obtain jurisdiction-specific guardianship advice, and close model limitations before using outputs for decisions. Do not select hardware or begin construction before the requirements and safety gates are satisfied.
+**No active project work is scheduled before property selection.** Keep the repository in maintenance-only mode: correct defects, preserve reproducible validation, and record only material research or decisions. Once a property is selected, obtain owner approval to reactivate and follow the [reactivation gate](PROJECT_HOLD_AND_REACTIVATION.md). Site-specific design, purchases and construction remain separate approval stages.
 
 ---
 **Repository:** `arazshirafkan/Wanger-Living-Lab`  
-**Status:** Foundation / research / documentation  
+**Status:** ON HOLD — SITE ACQUISITION  
 **Language:** English-first technical source; Persian companion documentation may be added as the project matures.

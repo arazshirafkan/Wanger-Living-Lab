@@ -1,3 +1,9 @@
+## 2026-12-31 — Project placed on hold pending site acquisition
+- Recorded the current project lifecycle decision as **ON HOLD — SITE ACQUISITION**.
+- Added a formal holding-state and reactivation-gate document defining completed foundation work, maintenance-only activity, deferred site-dependent work, minimum reactivation inputs and approval boundaries.
+- Updated README and roadmap so the hold status and next step are unambiguous.
+- This status is not construction readiness, professional approval or real-world safety validation. No property, purchases, paid services, deployment, installation or construction were authorized.
+
 ## 2026-12-31 — Site data, time-window care and lifecycle economics
 - Added energy time-series provenance/quality validation and a site measurement protocol. Actual site measurements remain blocked until a property and safe metering plan exist.
 - Added a time-window care validator using distinct pseudonymous resources, overlap detection, maximum matching and guardian-only eligibility. No real family roster is stored.
