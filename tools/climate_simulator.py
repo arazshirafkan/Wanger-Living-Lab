@@ -90,8 +90,8 @@ def simulate(rows,cfg):
       "configuration":cfg,"totals":totals,"steps":steps}
 def self_test():
     assert abs(rh_from_humidity_ratio(20,humidity_ratio_from_rh(20,50))-50)<1e-6
-    rows=[{"timestamp":"1","outdoor_temp_c":"0","outdoor_rh_pct":"80","solar_gain_kwh":"0","internal_gain_kwh":"0","moisture_generation_kg_h":"0"},
-          {"timestamp":"2","outdoor_temp_c":"0","outdoor_rh_pct":"80","solar_gain_kwh":"0","internal_gain_kwh":"0","moisture_generation_kg_h":"0"}]
+    rows=[{"timestamp":"1","zone":"house","outdoor_temp_c":"0","outdoor_rh_pct":"80","solar_gain_kwh":"0","internal_gain_kwh":"0","moisture_generation_kg_h":"0"},
+          {"timestamp":"2","zone":"house","outdoor_temp_c":"0","outdoor_rh_pct":"80","solar_gain_kwh":"0","internal_gain_kwh":"0","moisture_generation_kg_h":"0"}]
     cfg={"volume_m3":100,"thermal_mass_kwh_per_k":5,"interval_hours":1,"initial_indoor_temp_c":10,
       "initial_indoor_rh_pct":50,"envelope_ua_w_k":100,"ventilation_ach":0.5,"solar_gain_factor":1,
       "heating_setpoint_c":20,"cooling_setpoint_c":26,"heating_capacity_kw":5,"cooling_capacity_kw":5,
