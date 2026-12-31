@@ -91,3 +91,16 @@ Tool: `tools/climate_simulator.py`; interface: `tools/climate-model-README.md`.
 - Verify stale telemetry is surfaced as unknown/fault, not normal.
 - Test least privilege, caregiver expiry, admin elevation, device revocation, offline backup restoration and external-egress denial.
 - Complete professional review for interfaces to certified life-safety, electrical, water and HVAC systems.
+
+
+## 14. Combined outage and continuity verification
+
+The controlled scenario catalogue is maintained in `engineering/failure-analysis/failure-drill-plan.md`; the response baseline is `engineering/failure-analysis/combined-outage-response-matrix.md`.
+
+- DR-013..DR-025 are proposed scenarios and remain NOT RUN until a safe environment and reviewer are available.
+- Each scenario must link to its FMEA mode(s), hazard(s), common-cause dependency and SRS requirement(s).
+- A pass requires observed behavior, evidence capture, reviewer sign-off and no violation of the safety boundary.
+- Caregiver handover passes only after explicit acceptance by the receiving responsible adult. Notification delivery/read receipt is insufficient.
+- Combined power/network/server/communications failures must be tested in simulation or isolated bench environments before any site commissioning.
+- Any scenario involving life-safety devices, mains electricity, potable-water protection, occupied-space ventilation or animal life-support requires approved professional commissioning; no deliberate hazardous live failure is permitted.
+- A failed or blocked scenario keeps linked requirements unverified and must create a corrective action and retest record.

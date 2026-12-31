@@ -45,3 +45,13 @@ Dates use YYYY-MM-DD.
 - Added project charter, vision, roadmap, architecture principles and initial ADRs.
 - Added requirements, continuity, safety, privacy, energy, water, greenhouse, aquaponics, animal-care, operations and research documents.
 - All engineering concepts are proposals; no physical implementation is represented as complete.
+
+
+## 2026-12-31 — Validation and continuity engineering
+
+- Added GitHub Actions Python validation workflow; latest run `52968110519` completed successfully with compile, energy/water/climate self-tests and sample CLI runs.
+- Expanded FMEA-001 with 12 role-owned action records and evidence-based closure rules; no risks are closed.
+- Expanded common-cause analysis with 15 combined dependency scenarios and an independence checklist.
+- Expanded failure drill plan with DR-013..DR-025, explicit pass/fail/blocked rules and safe test boundaries.
+- Added combined outage and continuity response matrix covering 16 outage combinations, human handover states and recovery gates.
+- Updated README, VVP and roadmap references. All new operational controls remain proposed pending site-specific review and evidence.

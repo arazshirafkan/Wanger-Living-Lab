@@ -85,3 +85,44 @@ No dependency is considered independent merely because it has a separate product
 - FMEA: FM-001..FM-024.
 - Hazard register: H-001..H-024.
 - Requirements: WLL-RES-002, WLL-RES-004, WLL-ENE-003, WLL-ENE-004, WLL-ENE-006, WLL-CONT-005, WLL-CONT-013, WLL-CONT-014.
+
+
+## 7. Combined dependency scenarios (revision 0.2.0)
+
+The table below tests combinations rather than treating each failure independently. "First response" is a high-level human action, not a wiring or repair instruction. Exact response times, reserve thresholds and service limits remain TBD until site data and qualified review exist.
+
+| Scenario | Concurrent loss / common cause | Functions potentially lost | What must remain independent | First response and fallback | Required proof |
+|---|---|---|---|---|---|
+| CC-S01 | Grid outage + battery/BMS unavailable | Normal power and stored backup | Certified life-safety protection; safe manual isolation; independent human communication | Confirm people safe; follow commissioned reduced-operation/relocation plan; call qualified energy service | Energy simulation, controlled load test and professional commissioning |
+| CC-S02 | Grid outage + inverter/transfer failure | Backup distribution and critical circuits | Equipment-native protections and safe evacuation/relocation | Do not open equipment; use approved emergency plan and qualified electrician | Bench simulation and commissioning records |
+| CC-S03 | Grid outage + cold/heat event | Energy and indoor climate resilience | Passive protection, independent alarm and human relocation option | Move occupants if conditions may become unsafe; activate human support | Seasonal thermal/energy analysis and safe scenario exercise |
+| CC-S04 | Router/switch failure + internet unavailable | Dashboard, remote alerts and device coordination | C0 protections and C1 local controllers with local fallback | Use local indicators, physical controls and printed instructions; arrange on-site check | Isolated network test |
+| CC-S05 | Server/storage failure + identity service unavailable | Dashboard, history, automation orchestration and login | Local controller operation and manual operation without central credentials | Use local/manual procedure; restore only from verified offline backup | Server-off and identity-off fault injection; restore report |
+| CC-S06 | Cloud/push provider unavailable + phone lost/depleted | Remote alert and acknowledgement path | Local audible/visual alarm and an independent human check route | Use the private contact tree and on-site check; do not count delivery as response | Lost-device and provider-outage tabletop/drill |
+| CC-S07 | Sensor drift + actuator stuck | Monitoring and control response | Independent equipment limits, mechanical protections and human observation | Stop affected nonessential automation; trained person verifies physical state | Bench fault injection with safe dummy loads |
+| CC-S08 | Plant-room flood/fire + shared power/network equipment | Multiple power, IT, pump and communications functions | Physically separated life-safety protection and a safe exit/relocation path | Evacuate when indicated; emergency services first; do not enter affected plant room | Site hazard review by qualified professionals; tabletop only until approved |
+| CC-S09 | Water leak + electrical outage + pump interruption | Water service, powered pumping and some monitoring | Safe physical isolation, gravity drainage where engineered, human inspection | Keep clear of water/electrical hazards; isolate only if safe and trained; summon professionals | Tabletop and isolated water rig |
+| CC-S10 | Aquaponics pump failure + aeration backup power depleted | Flow and oxygenation | Truly independent aeration source and direct trained human response | Attend immediately under species-specific contingency; move stock only under approved husbandry plan | Empty test rig; no live-animal fault injection |
+| CC-S11 | Greenhouse climate controller failure + heatwave + sensor fault | Climate regulation and trustworthy telemetry | Passive shading/ventilation, independent temperature indication and human access | Use approved manual protection; move any animals to a pre-approved safe habitat | Empty greenhouse simulation and specialist review |
+| CC-S12 | Primary caregiver unavailable + phone/network failure | Care coordination and remote alerts | Pre-agreed backup adult, offline contact instructions and explicit acceptance | Activate backup through independent contact method; verify physical handover | Tabletop exercise with participants who did not author the plan |
+| CC-S13 | Both usual adults unavailable + first backup adult unreachable | Primary family care handover | Second legally appropriate adult and separate animal-care coverage | Coordinator activates next accepted backup; urgent local authority route if no safe adult coverage | Private tabletop and legal review; never publish identities |
+| CC-S14 | Ransomware + stale backup + maintenance contractor unavailable | Data/configuration restoration and specialist support | Printed procedures, independent local controllers, exportable configuration and alternative service | Isolate affected IT; keep physical systems in safe local mode; use last verified offline copy | Isolated restore exercise and supplier/parts review |
+| CC-S15 | Shared maintenance error + common credentials + simultaneous update | Multiple controllers or access paths corrupted | Independent interlocks, staged rollback and physical manual control | Stop rollout, revoke affected credentials, isolate affected non-safety network and follow recovery plan | Change-control tabletop and staged lab rollback test |
+
+## 8. Independence test checklist
+
+For each claimed redundant path, reviewers must answer all of the following:
+- Does it use a different physical location and hazard exposure where needed?
+- Does it use a different upstream power source, protection path and conversion chain?
+- Does it avoid the same router, switch, identity provider, cloud, phone and credentials?
+- Does it have an independent sensor or a credible human observation method?
+- Does it avoid a shared valve, pipe, pump intake, cable route or actuator?
+- Is a trained human available, reachable and able to access the site?
+- Can the fallback be used without the founder's account, memory or presence?
+- Has the dependency been isolated in a safe test or reviewed by an appropriately qualified professional?
+
+A "no" or "unknown" answer is an open dependency, not a pass.
+
+## 9. Revision 0.2.0 review status
+
+Fifteen combined scenarios and an independence checklist have been added. They are analysis prompts only. No site-specific independence claim, quantitative reliability claim or safety acceptance is made.

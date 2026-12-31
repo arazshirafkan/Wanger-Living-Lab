@@ -63,3 +63,35 @@ For each row, later add site-specific cause, existing safeguards, design control
 
 ## 7. Review status
 Preliminary desk analysis only. No risk has been closed. No physical control is verified.
+
+
+## 8. Action register and closure criteria (revision 0.2.0)
+
+The following actions convert the screening findings into design-review work. Owners are role names, not assigned people. No action is closed by writing this table; closure requires the evidence listed below and reviewer acceptance.
+
+| Action ID | Related failure modes | Required action | Accountable role | Closure evidence / gate | Status |
+|---|---|---|---|---|---|
+| FA-001 | FM-004, FM-009, FM-010, FM-014, FM-015 | Define independent safe states and identify which protections must be certified or professionally designed | Safety lead + relevant licensed designer | Approved hazard review, design documents and professional sign-off where required; Gate B/D | OPEN |
+| FA-002 | FM-001..FM-006 | Produce measured load inventory, criticality tiers, seasonal energy balance and loss-of-source response | Energy lead | Meter-reconciled load schedule, sensitivity analysis and reviewed single-line design; Gate B | OPEN |
+| FA-003 | FM-002, FM-003, FM-012 | Identify common battery, inverter, transfer, aeration and pump dependencies; quantify degraded-service limits | Energy/aquatics leads | Dependency map, manufacturer limits, independent review and controlled bench evidence; Gate B/C | OPEN |
+| FA-004 | FM-007, FM-008, FM-020, FM-022, FM-023 | Demonstrate that server, router, identity, cloud and AI failures do not disable independent protection or local fallback | Digital architecture lead | Isolated fault-injection report and reviewed network/data-flow diagrams; Gate C | OPEN |
+| FA-005 | FM-009, FM-010, FM-013, FM-015, FM-016 | Define sensor plausibility, actuator feedback, safe output bounds and manual isolation per domain | Controls lead | I/O schedule, failure-state table and bench tests; Gate B/C | OPEN |
+| FA-006 | FM-011, FM-012, FM-017 | Define species-specific welfare limits, independent backup, direct observation frequency and trained response | Animal/aquatics care lead + veterinarian | Approved husbandry plan, empty-rig test evidence and staffed response plan; before stocking | OPEN |
+| FA-007 | FM-018, FM-019 | Build human care coverage and alert escalation that requires explicit acceptance, not mere message delivery | Continuity coordinator | Private coverage roster, tabletop report, acknowledgement/escalation drill; Gate E | OPEN |
+| FA-008 | FM-013, FM-014 | Verify potable/non-potable physical separation, backflow protection, drainage and contamination response | Licensed plumbing/water professional | Approved drawings, inspection and required test records; Gate D | OPEN |
+| FA-009 | FM-016 | Define greenhouse heat/frost safe mode and confirm whether any animals may ever be present | Greenhouse lead + relevant welfare specialist | Zone-specific hazard review and empty-greenhouse simulation; Gate C | OPEN |
+| FA-010 | FM-021 | Enforce advisory-only AI boundary and test AI shutdown/prompt injection without changing safety behavior | Digital security lead | Access-control evidence and negative test logs; Gate C | OPEN |
+| FA-011 | FM-022, FM-024 | Establish offline backup, restore tests, asset register, maintenance calendar, spares and service alternatives | Operations/maintenance lead | Restore report, inventory audit and service coverage review; Gate E | OPEN |
+| FA-012 | FM-023 | Run combined-failure tabletop and controlled simulation across power, network, server, alert and human availability | Safety lead + continuity coordinator | Completed combined-outage matrix and reviewed exercise report; Gate C/E | OPEN |
+
+### Required per-row evidence fields
+
+Before any significant row can be closed, record: site/equipment context; failure cause; existing safeguards (distinguished from proposed controls); initial and residual S/O/D; rationale for each score; action owner; due gate; test or inspection ID; evidence link; reviewer; approval date; unresolved assumptions. Do not enter residual scores until a control is implemented and its effectiveness has been demonstrated.
+
+### Priority review rule
+
+FM-002, FM-009, FM-010, FM-012, FM-014, FM-015, FM-017, FM-018, FM-019 and FM-023 remain mandatory high-priority review items because their preliminary S=5 and/or RPN is at least 50. Their current RPN values are not proof of acceptable risk. No residual risk is accepted in this revision.
+
+## 9. Revision 0.2.0 review status
+
+This revision adds action ownership by role and explicit closure evidence only. It does not change preliminary S/O/D ratings, establish installed safeguards, or close any failure mode. Owner/co-owner and competent professional reviews remain pending.

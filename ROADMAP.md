@@ -11,7 +11,7 @@ Still open: owner/co-owner review; qualified safety/electrical review; jurisdict
 Exit: reviewed requirements baseline, site-independent risk review, and approved feasibility plan. No procurement or construction authorization.
 
 ## Stage 2 — Digital architecture and simulations
-Validate the energy, water and climate screening models against utility/meter records, local rainfall, surveyed catchment geometry, indoor/outdoor sensor records and sourced weather data. Run separate house and greenhouse climate scenarios with zone-specific parameters. Perform sensitivity runs for drought, high demand, rainfall extremes, tank capacity, heatwaves, cold spells, ventilation loss, humidity and condensation. Complete the integrated digital architecture threat and failure review. Model aquaponics only after species, scale and husbandry expertise are identified.
+Validate the energy, water and climate screening models against utility/meter records, local rainfall, surveyed catchment geometry, indoor/outdoor sensor records and sourced weather data. Run separate house and greenhouse climate scenarios with zone-specific parameters. Perform sensitivity runs for drought, high demand, rainfall extremes, tank capacity, heatwaves, cold spells, ventilation loss, humidity and condensation. Complete the integrated digital architecture threat and failure review. The initial combined-outage response matrix and 13 additional controlled drill cases are documented; execution and site-specific thresholds remain open. Model aquaponics only after species, scale and husbandry expertise are identified.
 Exit: documented models, assumptions, sensitivity analysis and validation plan.
 
 ## Stage 3 — Bench-scale experiments

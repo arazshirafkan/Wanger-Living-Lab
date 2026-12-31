@@ -40,6 +40,8 @@ The project may eventually cover smart-home control, local computing and AI, ene
 - [Verification and Validation Plan](engineering/verification/verification-and-validation-plan.md).
 - [Open Decisions and Assumptions](engineering/requirements/open-decisions-and-assumptions.md).
 - [Common-cause dependency analysis](engineering/architecture/common-cause-dependency-analysis.md).
+- [Combined outage and continuity response matrix](engineering/failure-analysis/combined-outage-response-matrix.md).
+- [Failure drill plan](engineering/failure-analysis/failure-drill-plan.md) and [initial FMEA](engineering/failure-analysis/FMEA-001-initial-failure-mode-and-effects-analysis.md).
 - [Family and caregiver operations handbook](operations/family-and-caregiver-handbook.md).
 - [Energy simulation tool and sample data](tools/README.md).
 - [Water balance model](tools/water-model-README.md) and [sample data](tools/data/water-sample.csv).
